@@ -14,7 +14,7 @@
       "timeZone": "Europe/Brussels",
       "category": "exhibition",
       "officialUrl": "https://bonsaiassociation.be/trophy/",
-      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "manualVerifiedAt": "2026-12-02T17:30:09Z",
       "internationalHighlight": true,
       "aliases": [
         "The Trophy",
@@ -36,7 +36,11 @@
         "geonamesId": 2797670,
         "license": "CC BY 4.0"
       },
-      "reviewedContentFingerprint": "f424180f59b9f8b4beb043f421ef7218bd3d8261a5fe05fa01259e5bdcfbbb87"
+      "reviewedContentFingerprint": "9aac398e1432c5ea9e9a3a93f22759dfc870e4f4277213f67f45008c62aaad8e",
+      "evidenceRegion": {
+        "start": "Program overview",
+        "end": "PARKING The Limburghal"
+      }
     },
     {
       "id": "longvalley:boerse:2027",
@@ -81,7 +85,7 @@
       "timeZone": "Europe/London",
       "category": "exhibition",
       "officialUrl": "https://www.ukbonsaiassoc.org/event-calendar.html",
-      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "manualVerifiedAt": "2026-12-02T17:30:09Z",
       "internationalHighlight": false,
       "aliases": [],
       "legacyIds": [],
@@ -100,7 +104,11 @@
         "geonamesId": 2656708,
         "license": "CC BY 4.0"
       },
-      "reviewedContentFingerprint": "9848c0cab593dd90ef1fb57b79cfd58aa8e27f7c27986466cdbe9d1cf9b4a438"
+      "reviewedContentFingerprint": "d1899143e21f3e4109d987f331bb48f03ff561ee12979ff2c320ba6bce870a1c",
+      "evidenceRegion": {
+        "start": "10Jan27 Sun (Confirmed)",
+        "end": "16Jan27 Sat (Confirmed)"
+      }
     },
     {
       "id": "pbe:2027",
@@ -202,7 +210,7 @@
       "timeZone": "Europe/Madrid",
       "category": "convention",
       "officialUrl": "https://web.ubebonsai.es/formulario-de-inscripcion/",
-      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "manualVerifiedAt": "2026-12-02T17:30:10Z",
       "internationalHighlight": true,
       "aliases": [],
       "legacyIds": [],
@@ -219,7 +227,11 @@
         "geonamesId": 3129857,
         "license": "CC BY 4.0"
       },
-      "reviewedContentFingerprint": "07185b3bd797252184ca63a09f5c4f470edafed7f0173774112b7ba9fa56e440"
+      "reviewedContentFingerprint": "4185e5173c4f1ed59a88ec81eaa5f496839b87d1d3af7178b19af80b32429d7a",
+      "evidenceRegion": {
+        "start": "Unión del Bonsái Español (U.B.E) organiza por octava vez",
+        "end": "El concurso de bonsáis se regirá"
+      }
     },
     {
       "id": "porto:congresso:2026",
@@ -295,7 +307,7 @@
       "timeZone": "Europe/Amsterdam",
       "category": "exhibition",
       "officialUrl": "https://www.bonsai-overijssel.nl/Agenda/",
-      "manualVerifiedAt": "2026-11-13T19:34:22Z",
+      "manualVerifiedAt": "2026-12-02T17:30:10Z",
       "internationalHighlight": false,
       "aliases": [],
       "legacyIds": [],
@@ -312,10 +324,10 @@
         "geonamesId": 2751801,
         "license": "CC BY 4.0"
       },
-      "reviewedContentFingerprint": "7598ba4452a0dcf43ecbfe515c139736a19371b9e03669710a8cebc90452ffdd",
+      "reviewedContentFingerprint": "1d9a8f250482c5051bd59d41539d4def24a2db1123e74a3de9ed0c62ed34d895",
       "evidenceRegion": {
-        "start": "EVENEMENTEN 2027:",
-        "end": "Toekomstige evenementen:"
+        "start": "Zaterdag 17 april Bonsai Show 2027",
+        "end": "29 en 30 mei"
       }
     },
     {
@@ -399,7 +411,7 @@
       "timeZone": "America/Toronto",
       "category": "club",
       "officialUrl": "https://torontobonsai.org/schedule/",
-      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "manualVerifiedAt": "2026-12-02T17:30:10Z",
       "internationalHighlight": false,
       "aliases": [],
       "legacyIds": [],
@@ -418,7 +430,11 @@
         "geonamesId": 6167865,
         "license": "CC BY 4.0"
       },
-      "reviewedContentFingerprint": "1e88fccea865292011a040120cc9ceeee0d850c5c360eead3a7559ed540e549e"
+      "reviewedContentFingerprint": "af7ee1f793b8439e3d0bc65cde75364463bd92ce150a6e9d3575cb9fbe8628bb",
+      "evidenceRegion": {
+        "start": "DEC 14 General Meeting",
+        "end": "DEC 23 Bonsai 101"
+      }
     },
     {
       "id": "tbs:meeting:2027-01-11",
@@ -432,7 +448,7 @@
       "timeZone": "America/Toronto",
       "category": "club",
       "officialUrl": "https://torontobonsai.org/schedule/",
-      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "manualVerifiedAt": "2026-12-02T17:30:10Z",
       "internationalHighlight": false,
       "aliases": [],
       "legacyIds": [],
@@ -451,7 +467,11 @@
         "geonamesId": 6167865,
         "license": "CC BY 4.0"
       },
-      "reviewedContentFingerprint": "1e88fccea865292011a040120cc9ceeee0d850c5c360eead3a7559ed540e549e"
+      "reviewedContentFingerprint": "6b15e0d964d0cb5163edbd537a113996613a18a04b82b1397de50254d0107929",
+      "evidenceRegion": {
+        "start": "JAN 11 General Meeting",
+        "end": "JAN 27 Bonsai 101"
+      }
     },
     {
       "id": "tbs:meeting:2027-02-08",
@@ -465,7 +485,7 @@
       "timeZone": "America/Toronto",
       "category": "club",
       "officialUrl": "https://torontobonsai.org/schedule/",
-      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "manualVerifiedAt": "2026-12-02T17:30:10Z",
       "internationalHighlight": false,
       "aliases": [],
       "legacyIds": [],
@@ -484,7 +504,11 @@
         "geonamesId": 6167865,
         "license": "CC BY 4.0"
       },
-      "reviewedContentFingerprint": "1e88fccea865292011a040120cc9ceeee0d850c5c360eead3a7559ed540e549e"
+      "reviewedContentFingerprint": "bac80fe8ec934aa1fbe2a19e254ebf18dde78b230f4d8526f980d163262b50fe",
+      "evidenceRegion": {
+        "start": "FEB 8 General Meeting",
+        "end": "FEB 24 Bonsai 101"
+      }
     },
     {
       "id": "tbs:meeting:2027-03-08",
@@ -498,7 +522,7 @@
       "timeZone": "America/Toronto",
       "category": "club",
       "officialUrl": "https://torontobonsai.org/schedule/",
-      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "manualVerifiedAt": "2026-12-02T17:30:10Z",
       "internationalHighlight": false,
       "aliases": [],
       "legacyIds": [],
@@ -517,7 +541,11 @@
         "geonamesId": 6167865,
         "license": "CC BY 4.0"
       },
-      "reviewedContentFingerprint": "1e88fccea865292011a040120cc9ceeee0d850c5c360eead3a7559ed540e549e"
+      "reviewedContentFingerprint": "3c7fe76ac1c86fdcdb25098cf6197c6a736ee561d10f159c2b07e065edba7717",
+      "evidenceRegion": {
+        "start": "MAR 8 General Meeting",
+        "end": "MAR 24 Bonsai 101"
+      }
     },
     {
       "id": "aba:mega:2027",
@@ -531,7 +559,7 @@
       "timeZone": "Europe/Vienna",
       "category": "convention",
       "officialUrl": "https://bonsaiclub-steiermark.at/index.php/events/184-bonsai-mega-event-am-mondsee",
-      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "manualVerifiedAt": "2026-12-02T17:30:10Z",
       "internationalHighlight": false,
       "aliases": [],
       "legacyIds": [],
@@ -542,7 +570,11 @@
       ],
       "startTime": "09:00",
       "endTime": "17:00",
-      "reviewedContentFingerprint": "918a8f652e304a51275eead73ed09a463bb8a9c24821700b426b71b07ba6c5ea"
+      "reviewedContentFingerprint": "43bed2d995f886d4aa87bf903f3f368fea8005149b003362c393df8c161da7e2",
+      "evidenceRegion": {
+        "start": "Programm Bonsai Mega-Event",
+        "end": "Kostenfreier Parkplatz"
+      }
     },
     {
       "id": "saar:2026-12-05",
@@ -687,6 +719,98 @@
         "license": "CC BY 4.0",
         "postalCode": "66793"
       }
+    },
+    {
+      "id": "gafu:2027-01-08",
+      "sourceId": "gafu",
+      "title": "第52回雅風展 · 52nd Gafu-ten Exhibition",
+      "startsAt": "2027-01-08",
+      "endsAt": "2027-01-10",
+      "countryCode": "JP",
+      "city": "Kyoto",
+      "venue": "Miyako Messe, Kyoto",
+      "timeZone": "Asia/Tokyo",
+      "category": "exhibition",
+      "officialUrl": "https://shohin-bonsai.or.jp/event/52nd-gafu-ten-exhibition/",
+      "evidence": [
+        "January 8 (Fri) – 10 (Sun), 2027",
+        "Miyako Messe",
+        "Kyoto City"
+      ],
+      "evidenceRegion": {
+        "start": "52nd Gafu-ten Exhibition January",
+        "end": "Concurrent Event:"
+      },
+      "manualVerifiedAt": "2026-12-02T17:30:11Z",
+      "reviewedContentFingerprint": "128ba71c8defaad29f496b42f1b89d62664054de0a1ddd1b1547b921b9e37aee"
+    },
+    {
+      "id": "serralves:2026-12-13",
+      "sourceId": "serralves",
+      "title": "Workshop Iniciação Bonsai",
+      "startsAt": "2026-12-13",
+      "endsAt": "2026-12-13",
+      "countryCode": "PT",
+      "city": "Porto",
+      "venue": "Serralves, Porto",
+      "timeZone": "Europe/Lisbon",
+      "category": "workshop",
+      "officialUrl": "https://www.serralves.pt/en/atividades-serralves/1312-workshop-iniciacao-bonsai/",
+      "evidence": [
+        "INTRODUCTION TO BONSAI WORKSHOP",
+        "Serralves Workshops",
+        "13 DEC 2026"
+      ],
+      "evidenceRegion": {
+        "start": "Cursos e Workshops INTRODUCTION",
+        "end": "A certificate of participation"
+      },
+      "manualVerifiedAt": "2026-12-02T17:30:11Z",
+      "reviewedContentFingerprint": "4d60e7f41e7530f38d864be44fc6f34bc0813ab98e1c1e15a5f3400f6eae8fa3"
+    },
+    {
+      "id": "bci-italy:2027-10-01",
+      "sourceId": "bci-italy",
+      "title": "BCI 2027 Italy Exhibition",
+      "startsAt": "2027-10-01",
+      "endsAt": "2027-10-03",
+      "countryCode": "IT",
+      "city": "Catanzaro",
+      "venue": "Catanzaro, Italy",
+      "timeZone": "Europe/Rome",
+      "category": "exhibition",
+      "officialUrl": "https://bonsai-bci.com/events/7497",
+      "evidence": [
+        "October 1, 2027",
+        "October 3, 2027",
+        "Catanzaro"
+      ],
+      "evidenceRegion": {
+        "start": "October 1, 2027",
+        "end": "Share: Copy"
+      },
+      "manualVerifiedAt": "2026-12-02T17:30:11Z",
+      "reviewedContentFingerprint": "14adfbf16ae571ea816fc3ee8b061c4bf63d80bf6da840a26e8a11973e85e094"
+    },
+    {
+      "id": "biella:2027-01-23",
+      "sourceId": "biella",
+      "title": "Biella Bonsai",
+      "startsAt": "2027-01-23",
+      "endsAt": "2027-01-24",
+      "countryCode": "IT",
+      "city": "Biella",
+      "venue": "Città Studi Biella",
+      "timeZone": "Europe/Rome",
+      "category": "exhibition",
+      "officialUrl": "https://www.kumanoenbonsai.it/eventi/biella-bonsai",
+      "evidence": [
+        "23 e 24 gennaio 2027",
+        "Città Studi Biella",
+        "Biella Bonsai"
+      ],
+      "manualVerifiedAt": "2026-12-02T17:30:11Z",
+      "reviewedContentFingerprint": "f58c8292d60ef56a2cc18099aafa2e368a5480a15a64167103e1701c7f13bd1e"
     }
   ]
 }

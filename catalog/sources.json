@@ -944,6 +944,107 @@
         "lastSuccessfulFetchAt": "2026-11-13T19:29:09Z",
         "status": "fetched"
       }
+    },
+    {
+      "id": "gafu",
+      "organization": "All Japan Shohin-Bonsai Association",
+      "countryCodes": [
+        "JP"
+      ],
+      "url": "https://shohin-bonsai.or.jp/event/52nd-gafu-ten-exhibition/",
+      "allowedHosts": [
+        "shohin-bonsai.or.jp"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      }
+    },
+    {
+      "id": "serralves",
+      "organization": "Fundação de Serralves",
+      "countryCodes": [
+        "PT"
+      ],
+      "url": "https://www.serralves.pt/en/atividades-serralves/1312-workshop-iniciacao-bonsai/",
+      "allowedHosts": [
+        "www.serralves.pt"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      }
+    },
+    {
+      "id": "bci-italy",
+      "organization": "Bonsai Clubs International",
+      "countryCodes": [
+        "IT"
+      ],
+      "url": "https://bonsai-bci.com/events/7497",
+      "allowedHosts": [
+        "bonsai-bci.com",
+        "www.bonsai-bci.com"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      }
+    },
+    {
+      "id": "biella",
+      "organization": "Kuma No En",
+      "countryCodes": [
+        "IT"
+      ],
+      "url": "https://www.kumanoenbonsai.it/eventi/biella-bonsai",
+      "allowedHosts": [
+        "www.kumanoenbonsai.it"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      }
+    },
+    {
+      "id": "powsin",
+      "organization": "Japońskie Ogrody Bonsai",
+      "countryCodes": [
+        "PL"
+      ],
+      "url": "https://www.ogrodybonsai.com.pl/aktualnosci.html",
+      "allowedHosts": [
+        "www.ogrodybonsai.com.pl"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      }
     }
   ]
 }
