@@ -1,0 +1,2943 @@
+{
+  "schemaVersion": 2,
+  "minimumReaderVersion": 2,
+  "releaseSequence": 1796232119,
+  "version": "2026-12-02.1796232119",
+  "publishedAt": "2026-12-02T17:21:59Z",
+  "verifiedAt": "2026-12-02T17:21:59Z",
+  "coverageStart": "2026-12-02",
+  "coverageEnd": "2028-10-08",
+  "completeSourceIds": [
+    "bonsai-art",
+    "aba",
+    "long-valley",
+    "ukba",
+    "irish-iba",
+    "pacific-expo",
+    "toronto",
+    "illawarra",
+    "nzba",
+    "nzba-ics",
+    "za-workshop",
+    "ube",
+    "felab",
+    "porto",
+    "ffb",
+    "trophy-venue",
+    "trophy-organizer",
+    "ubi",
+    "overijssel",
+    "polish-association",
+    "taikanten",
+    "kokufu",
+    "singapore",
+    "wbff-china",
+    "wbff-india",
+    "wbff-global",
+    "steiermark-mondsee",
+    "nzba-hamilton-2027",
+    "nzba-hamilton-2028",
+    "saar-club"
+  ],
+  "sources": [
+    {
+      "id": "bonsai-art",
+      "organization": "BONSAI Art",
+      "countryCodes": [
+        "DE"
+      ],
+      "url": "https://www.bonsai-art.com/wp-json/tribe/events/v1/events?ends_after=2026-11-12&per_page=50&page=1",
+      "enabled": true,
+      "priority": 50,
+      "authority": "editorial",
+      "adapter": "tribe",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.026770+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsai-art.com/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:07.071808+00:00",
+        "status": "fetched"
+      },
+      "name": "BONSAI Art",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-12-02T17:20:40Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:20:40Z",
+      "status": "healthy",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.bonsai-art.com/wp-json/tribe/events/v1/events?ends_after=2026-12-01&per_page=50&page=1",
+      "contentType": "application/json; charset=UTF-8",
+      "sha256": "3ffb59ebd3e986d867c18fa57a33bda46a62e82beb86a46e7581055073b307b2",
+      "bytes": 5905,
+      "robots": "allowed",
+      "upstreamReportedCount": 2,
+      "factsVerifiedAt": "2026-12-02T17:20:40Z",
+      "importedEventCount": 2,
+      "confirmedFutureCount": 2,
+      "firstFutureDate": "2026-12-05"
+    },
+    {
+      "id": "aba",
+      "organization": "Austrian Bonsai Association",
+      "countryCodes": [
+        "AT"
+      ],
+      "url": "https://www.austrianbonsaiassociation.at/index.php/temine",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.austrianbonsaiassociation.at/index.php/impressum"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.028771+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.austrianbonsaiassociation.at/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:05.508492+00:00",
+        "status": "fetched"
+      },
+      "name": "Austrian Bonsai Association",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": null,
+      "lastSuccessfulFetchAt": "2026-12-02T17:20:41Z",
+      "status": "gap",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.austrianbonsaiassociation.at/index.php/temine",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "f5c727f6b9ba8756f2a9e594b7c34236c840ce861f5739067993d8dc41d86415",
+      "bytes": 58878,
+      "robots": "allowed",
+      "gap": "Reachable official source; no validated future-event parser/records in this release.",
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "long-valley",
+      "organization": "Bonsai Long Valley",
+      "countryCodes": [
+        "CH"
+      ],
+      "url": "https://www.bonsailongvalley.ch/bonsaiboerse",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.bonsailongvalley.ch/datenschutz"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.029768+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsailongvalley.ch/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:05.510496+00:00",
+        "status": "fetched"
+      },
+      "name": "Bonsai Long Valley",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-12-02T17:20:41Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:20:41Z",
+      "status": "healthy",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.bonsailongvalley.ch/bonsaiboerse",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "fc5c95bd40b3695b6eb31cf9b80610ab11d279580cff1ab934346bc7f3bb57b5",
+      "bytes": 863099,
+      "robots": "allowed",
+      "factsVerifiedAt": "2026-11-13T19:06:58Z",
+      "importedEventCount": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-04-17"
+    },
+    {
+      "id": "ukba",
+      "organization": "UK Bonsai Association",
+      "countryCodes": [
+        "GB"
+      ],
+      "url": "https://www.ukbonsaiassoc.org/event-calendar.html",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.ukbonsaiassoc.org/cookies-privacy.html"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.030768+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.ukbonsaiassoc.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:05.897802+00:00",
+        "status": "fetched"
+      },
+      "name": "UK Bonsai Association",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-11-13T19:34:26Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:20:42Z",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "ukba:ayrshire-winter:2027",
+          "code": "evidence_changed"
+        }
+      ],
+      "httpStatus": 200,
+      "finalUrl": "https://www.ukbonsaiassoc.org/event-calendar.html",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "8bb10fb6eddf43228e872686367cf5d4f1bc79ebef20ad56e2517699a4916e8f",
+      "bytes": 125372,
+      "robots": "allowed",
+      "importedEventCount": 1,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": "2027-01-10"
+    },
+    {
+      "id": "irish-iba",
+      "organization": "Irish Bonsai Association",
+      "countryCodes": [
+        "IE"
+      ],
+      "url": "https://www.irishbonsaiassociation.ie/",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.515492+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.irishbonsaiassociation.ie/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:05.895804+00:00",
+        "status": "fetched"
+      },
+      "name": "Irish Bonsai Association",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": null,
+      "lastSuccessfulFetchAt": "2026-12-02T17:20:42Z",
+      "status": "gap",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.irishbonsaiassociation.ie/",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "d54bd971485c85085f4ee561de6602c56514fd38ae3bc1068920a0a83d3e7555",
+      "bytes": 952312,
+      "robots": "allowed",
+      "gap": "Reachable official source; no validated future-event parser/records in this release.",
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "pacific-expo",
+      "organization": "Pacific Bonsai Expo",
+      "countryCodes": [
+        "US"
+      ],
+      "url": "https://pacificbonsaiexpo.org/pages/venue",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://pacificbonsaiexpo.org/policies/privacy-policy",
+          "https://pacificbonsaiexpo.org/policies/terms-of-service"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.561490+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://pacificbonsaiexpo.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:06.131589+00:00",
+        "status": "fetched"
+      },
+      "name": "Pacific Bonsai Expo",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-12-02T17:20:43Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:20:43Z",
+      "status": "healthy",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://pacificbonsaiexpo.org/pages/venue",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "681935e2c2905d649d9982247bedf45082db0281a9b2603892d5af691c99ea6c",
+      "bytes": 369324,
+      "robots": "allowed",
+      "factsVerifiedAt": "2026-11-13T19:06:58Z",
+      "importedEventCount": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-02-06"
+    },
+    {
+      "id": "toronto",
+      "organization": "Toronto Bonsai Society",
+      "countryCodes": [
+        "CA"
+      ],
+      "url": "https://torontobonsai.org/schedule/",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.905801+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://torontobonsai.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:08.912706+00:00",
+        "status": "fetched"
+      },
+      "name": "Toronto Bonsai Society",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-11-13T19:34:32Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:20:45Z",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "tbs:meeting:2026-12-14",
+          "code": "evidence_changed"
+        },
+        {
+          "eventId": "tbs:meeting:2027-01-11",
+          "code": "evidence_changed"
+        },
+        {
+          "eventId": "tbs:meeting:2027-02-08",
+          "code": "evidence_changed"
+        },
+        {
+          "eventId": "tbs:meeting:2027-03-08",
+          "code": "evidence_changed"
+        }
+      ],
+      "httpStatus": 200,
+      "finalUrl": "https://torontobonsai.org/schedule/",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "09d6691d995d10acc11f4b67a35b6f9d1dcfeec9ac18227cade3cbabf4e55961",
+      "bytes": 58833,
+      "robots": "allowed",
+      "importedEventCount": 4,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": "2026-12-14"
+    },
+    {
+      "id": "illawarra",
+      "organization": "Illawarra Bonsai Society",
+      "countryCodes": [
+        "AU"
+      ],
+      "url": "https://www.illawarrabonsaisociety.org/2027-aabc-national-bonsai-convention",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.illawarrabonsaisociety.org/privacy-policy"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.970801+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.illawarrabonsaisociety.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:06.930343+00:00",
+        "status": "fetched"
+      },
+      "name": "Illawarra Bonsai Society",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-12-02T17:21:03Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:03Z",
+      "status": "healthy",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.illawarrabonsaisociety.org/2027-aabc-national-bonsai-convention",
+      "contentType": "text/html;charset=utf-8",
+      "sha256": "4e59e6f19919e87e08bdc8af5a6b7434917364852451c1ee10293530378f16f4",
+      "bytes": 783319,
+      "robots": "allowed",
+      "factsVerifiedAt": "2026-11-13T19:06:58Z",
+      "importedEventCount": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-05-21"
+    },
+    {
+      "id": "nzba",
+      "organization": "New Zealand Bonsai Association",
+      "countryCodes": [
+        "NZ",
+        "AU"
+      ],
+      "url": "https://www.bonsainz.com/events",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:06.150587+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsainz.com/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:06.557071+00:00",
+        "status": "fetched"
+      },
+      "name": "New Zealand Bonsai Association",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": null,
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:05Z",
+      "status": "gap",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.bonsainz.com/events",
+      "contentType": "text/html;charset=utf-8",
+      "sha256": "72a63f9722678cec1fda362174b1268b5247e9d8296f900a5c373dff9fac4197",
+      "bytes": 231098,
+      "robots": "allowed",
+      "gap": "Reachable official source; no validated future-event parser/records in this release.",
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "nzba-ics",
+      "organization": "New Zealand Bonsai Association",
+      "countryCodes": [
+        "NZ"
+      ],
+      "url": "https://www.bonsainz.com/events/living-legacy-bonsai-exhibition?format=ical",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "ics",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:06.574064+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsainz.com/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:06.788198+00:00",
+        "status": "fetched"
+      },
+      "timeZone": "Pacific/Auckland",
+      "city": "Dunedin",
+      "venue": "Otago Museum, H D Skinner Annex, Dunedin",
+      "officialUrl": "https://www.bonsainz.com/events/living-legacy-bonsai-exhibition",
+      "eventId": "nzba:living-legacy-2026",
+      "name": "New Zealand Bonsai Association",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-11-13T19:34:51Z",
+      "lastSuccessfulFetchAt": "2026-11-13T19:34:51Z",
+      "status": "error",
+      "errors": [
+        {
+          "code": "ValueError",
+          "message": "robots.txt disallows this source"
+        }
+      ],
+      "retainedLastGood": true,
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "za-workshop",
+      "organization": "Bonsai Tree (Pty) Ltd.",
+      "countryCodes": [
+        "ZA"
+      ],
+      "url": "https://www.bonsaitree.co.za/products/pine-decandling-and-needle-plucking-class-saturday-28th-november-2026-cape-town",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://judge.me/terms",
+          "https://judge.me/privacy",
+          "https://www.bonsaitree.co.za/policies/terms-of-service",
+          "https://www.bonsaitree.co.za/policies/privacy-policy"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:06.788198+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsaitree.co.za/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:08.658405+00:00",
+        "status": "fetched"
+      },
+      "name": "Bonsai Tree (Pty) Ltd.",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-11-13T19:34:52Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:06Z",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "bonsaitree:pine:2026-11-28",
+          "code": "evidence_changed"
+        }
+      ],
+      "httpStatus": 200,
+      "finalUrl": "https://www.bonsaitree.co.za/products/pine-decandling-and-needle-plucking-class-saturday-28th-november-2026-cape-town",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "6835d91c4bcf9bc0d3dce5e55775298eb76af2af9a98ddfbb0a37b080454b91d",
+      "bytes": 498343,
+      "robots": "allowed",
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "ube",
+      "organization": "Unión del Bonsái Español",
+      "countryCodes": [
+        "ES"
+      ],
+      "url": "https://web.ubebonsai.es/formulario-de-inscripcion/",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://web.ubebonsai.es/aviso-legal/"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:06.967342+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://web.ubebonsai.es/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:09.000826+00:00",
+        "status": "fetched"
+      },
+      "name": "Unión del Bonsái Español",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-11-13T19:34:54Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:08Z",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "ube:convention:2027",
+          "code": "evidence_changed"
+        }
+      ],
+      "httpStatus": 200,
+      "finalUrl": "https://web.ubebonsai.es/formulario-de-inscripcion/",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "3464dfcaea82633b42700183ee8a710b86b785d38c365fddc71fd32475758f2d",
+      "bytes": 110276,
+      "robots": "allowed",
+      "importedEventCount": 1,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": "2027-01-29"
+    },
+    {
+      "id": "felab",
+      "organization": "Federación Latinoamericana y Caribeña de Bonsái",
+      "countryCodes": [
+        "MX",
+        "AR",
+        "CL",
+        "CO",
+        "BR"
+      ],
+      "url": "https://felab.net/",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:07.072807+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://felab.net/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:07.265234+00:00",
+        "status": "fetched"
+      },
+      "name": "Federación Latinoamericana y Caribeña de Bonsái",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": null,
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:09Z",
+      "status": "gap",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://felab.net/",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "70c5ebed703c2d3b8ef5bdd238735e2059adfb40015e905eb55d59755c389ad3",
+      "bytes": 70716,
+      "robots": "allowed",
+      "gap": "Reachable official source; no validated future-event parser/records in this release.",
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "porto",
+      "organization": "Bonsai Clube do Porto",
+      "countryCodes": [
+        "PT"
+      ],
+      "url": "https://www.bonsaiclubedoporto.pt/post/congresso-portugues-de-bonsai-2026",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:07.270234+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsaiclubedoporto.pt/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:10.516801+00:00",
+        "status": "fetched"
+      },
+      "name": "Bonsai Clube do Porto",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-12-02T17:21:10Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:10Z",
+      "status": "healthy",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.bonsaiclubedoporto.pt/post/congresso-portugues-de-bonsai-2026",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "aedd98f289b7168a46846b3c7cabb149cb65ed64add6f73bc0ffa9d850dd929d",
+      "bytes": 7580,
+      "robots": "allowed",
+      "factsVerifiedAt": "2026-11-13T19:06:58Z",
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "ffb",
+      "organization": "Fédération Française de Bonsaï",
+      "countryCodes": [
+        "FR"
+      ],
+      "url": "https://ffbonsai.com/evenements-de-la-federation-de-bonsai/",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://ffbonsai.com/evenements-de-la-federation-de-bonsai/#privacy_overview"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:08.685403+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://ffbonsai.com/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:11.777470+00:00",
+        "status": "fetched"
+      },
+      "name": "Fédération Française de Bonsaï",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-12-02T17:21:14Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:14Z",
+      "status": "healthy",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://ffbonsai.com/evenements-de-la-federation-de-bonsai/",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "11dfb810ed0801528da8359d9486fc9389036c291906e80985579f9af199a3e1",
+      "bytes": 198636,
+      "robots": "allowed",
+      "factsVerifiedAt": "2026-11-13T19:06:58Z",
+      "importedEventCount": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-10-16"
+    },
+    {
+      "id": "trophy-venue",
+      "organization": "Limburghal",
+      "countryCodes": [
+        "BE"
+      ],
+      "url": "https://www.limburghal.be/agenda/the-trophy-2027-by-bonsai-association-belgium/",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.limburghal.be/wp-content/uploads/2019/04/WEB_PRIVACY_DISCLAIMER_LH_DEF.pdf"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:08.917699+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.limburghal.be/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:10.766607+00:00",
+        "status": "fetched"
+      },
+      "name": "Limburghal",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": null,
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:17Z",
+      "status": "gap",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.limburghal.be/agenda/the-trophy-2027-by-bonsai-association-belgium/",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "ff67a8c14e0f9313f16fbf9f90a893f7a2e8ba13a071728feffcff0081434a98",
+      "bytes": 88894,
+      "robots": "allowed",
+      "gap": "Reachable official source; no validated future-event parser/records in this release.",
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "trophy-organizer",
+      "organization": "Bonsai Association Belgium",
+      "countryCodes": [
+        "BE"
+      ],
+      "url": "https://bonsaiassociation.be/trophy/",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:09.008822+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://bonsaiassociation.be/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:10.480805+00:00",
+        "status": "fetched"
+      },
+      "name": "Bonsai Association Belgium",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-11-13T19:35:05Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:20Z",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "bab:trophy:2027",
+          "code": "evidence_changed"
+        }
+      ],
+      "httpStatus": 200,
+      "finalUrl": "https://bonsaiassociation.be/trophy/",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "440dc3bc0146ca4b3fd3c08674210bad4d1f1f4b93714834aff362c672204c2c",
+      "bytes": 261623,
+      "robots": "allowed",
+      "importedEventCount": 1,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": "2027-02-20"
+    },
+    {
+      "id": "ubi",
+      "organization": "Unione Bonsaisti Italiani",
+      "countryCodes": [
+        "IT"
+      ],
+      "url": "https://www.ubibonsai.it/",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.ubibonsai.it/diventare-socio/privacy.html"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:10.495798+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.ubibonsai.it/robots.txt",
+          "httpStatus": 404
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:15.541952+00:00",
+        "status": "fetched"
+      },
+      "name": "Unione Bonsaisti Italiani",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": null,
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:23Z",
+      "status": "gap",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.ubibonsai.it/",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "264da3fe89e75af75dcfc96e3a8a7f3924c3abae568fbc89ada7a6019962a2e5",
+      "bytes": 31066,
+      "robots": "not_found",
+      "gap": "Reachable official source; no validated future-event parser/records in this release.",
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "overijssel",
+      "organization": "Bonsai Vereniging Overijssel",
+      "countryCodes": [
+        "NL"
+      ],
+      "url": "https://www.bonsai-overijssel.nl/Agenda/",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:10.517800+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsai-overijssel.nl/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:11.308189+00:00",
+        "status": "fetched"
+      },
+      "name": "Bonsai Vereniging Overijssel",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-11-13T19:35:19Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:33Z",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "bvmnl:show:2027",
+          "code": "evidence_changed"
+        }
+      ],
+      "httpStatus": 200,
+      "finalUrl": "https://www.bonsai-overijssel.nl/Agenda/",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "99b142141e4a541672e933def98acee323e11ac4ea3f86ce7c8da611631bf6fb",
+      "bytes": 50263,
+      "robots": "allowed",
+      "importedEventCount": 1,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": "2027-04-17"
+    },
+    {
+      "id": "polish-association",
+      "organization": "Polska Asocjacja Bonsai",
+      "countryCodes": [
+        "PL"
+      ],
+      "url": "https://bonsaiklub.pl/",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:10.773672+00:00",
+        "httpStatus": null,
+        "robots": {
+          "url": "https://bonsaiklub.pl/robots.txt",
+          "error": "URLError"
+        },
+        "lastSuccessfulFetchAt": null,
+        "status": "fetch_error"
+      },
+      "name": "Polska Asocjacja Bonsai",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": null,
+      "lastSuccessfulFetchAt": null,
+      "status": "error",
+      "errors": [
+        {
+          "code": "URLError",
+          "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>"
+        }
+      ],
+      "retainedLastGood": false,
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "taikanten",
+      "organization": "BONSAI JAPAN / 日本盆栽大観展",
+      "countryCodes": [
+        "JP"
+      ],
+      "url": "https://bonsaijapan.jp/",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:10.946148+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://bonsaijapan.jp/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:14.074442+00:00",
+        "status": "fetched"
+      },
+      "name": "BONSAI JAPAN / 日本盆栽大観展",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-11-13T19:35:22Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:36Z",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "taikanten:46:2026",
+          "code": "evidence_changed"
+        }
+      ],
+      "httpStatus": 200,
+      "finalUrl": "https://bonsaijapan.jp/",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "6e8c0daac7207396d071deae2e0991286b74874d9bd87f3f04fed7bdc2e4a7c8",
+      "bytes": 87317,
+      "robots": "allowed",
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "kokufu",
+      "organization": "日本盆栽協会",
+      "countryCodes": [
+        "JP"
+      ],
+      "url": "https://bonsai-kyokai.or.jp/event.html",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:11.311190+00:00",
+        "httpStatus": null,
+        "robots": {
+          "url": "https://bonsai-kyokai.or.jp/robots.txt",
+          "error": "URLError"
+        },
+        "lastSuccessfulFetchAt": null,
+        "status": "fetch_error"
+      },
+      "name": "日本盆栽協会",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": null,
+      "lastSuccessfulFetchAt": null,
+      "status": "error",
+      "errors": [
+        {
+          "code": "URLError",
+          "message": "<urlopen error timed out>"
+        }
+      ],
+      "retainedLastGood": false,
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "singapore",
+      "organization": "Singapore Penjing & Stone Appreciation Society",
+      "countryCodes": [
+        "SG"
+      ],
+      "url": "https://www.singpenjingsg.org/news-and-updates",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:11.789465+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.singpenjingsg.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:12.645870+00:00",
+        "status": "fetched"
+      },
+      "name": "Singapore Penjing & Stone Appreciation Society",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-12-02T17:21:57Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:57Z",
+      "status": "healthy",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.singpenjingsg.org/news-and-updates",
+      "contentType": "text/html;charset=utf-8",
+      "sha256": "4fa75790874bfc965c9b792a6bcc2b58761ead6360ec3f265e36baffb6db6bea",
+      "bytes": 199205,
+      "robots": "allowed",
+      "factsVerifiedAt": "2026-11-13T19:06:58Z",
+      "importedEventCount": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2026-12-27"
+    },
+    {
+      "id": "wbff-china",
+      "organization": "WBFF China Region",
+      "countryCodes": [
+        "CN"
+      ],
+      "url": "https://www.wbffbonsai.org/wbffchina",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:12.654869+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.wbffbonsai.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:13.236610+00:00",
+        "status": "fetched"
+      },
+      "name": "WBFF China Region",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": null,
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:58Z",
+      "status": "gap",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.wbffbonsai.org/wbffchina",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "885b6770e9d359a9fbbb7f1cebe4dffb8c9a8c5a9a2e5f5b823a8bf9612e04e1",
+      "bytes": 3971159,
+      "robots": "allowed",
+      "gap": "Reachable official source; no validated future-event parser/records in this release.",
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "wbff-india",
+      "organization": "WBFF / South Asia Bonsai Federation",
+      "countryCodes": [
+        "IN"
+      ],
+      "url": "https://www.wbffbonsai.org/wbffsouthasia",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:13.427924+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.wbffbonsai.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:13.763097+00:00",
+        "status": "fetched"
+      },
+      "name": "WBFF / South Asia Bonsai Federation",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": null,
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:58Z",
+      "status": "gap",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.wbffbonsai.org/wbffsouthasia",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "7e7bdf90921ce1b0a31875d43eb30ba4b0fcfab4332688638c5054285bd4d771",
+      "bytes": 1621590,
+      "robots": "allowed",
+      "gap": "Reachable official source; no validated future-event parser/records in this release.",
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "wbff-global",
+      "organization": "World Bonsai Friendship Federation",
+      "countryCodes": [
+        "BE",
+        "ES",
+        "JP",
+        "NL",
+        "BR",
+        "CN"
+      ],
+      "url": "https://www.wbffbonsai.org/wbffevents",
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:13.846103+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.wbffbonsai.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:14.093442+00:00",
+        "status": "fetched"
+      },
+      "name": "World Bonsai Friendship Federation",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": null,
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:59Z",
+      "status": "gap",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.wbffbonsai.org/wbffevents",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "a74cda66e9728936477086daadd366d5d235e7fdf77e78224832a69bb5d85257",
+      "bytes": 1183517,
+      "robots": "allowed",
+      "gap": "Reachable official source; no validated future-event parser/records in this release.",
+      "importedEventCount": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null
+    },
+    {
+      "id": "steiermark-mondsee",
+      "organization": "Bonsaiclub Steiermark",
+      "countryCodes": [
+        "AT"
+      ],
+      "url": "https://bonsaiclub-steiermark.at/index.php/events/184-bonsai-mega-event-am-mondsee",
+      "enabled": true,
+      "priority": 20,
+      "authority": "federation",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal public event facts and link only; robots checked."
+      },
+      "name": "Bonsaiclub Steiermark",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-11-13T19:35:49Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:59Z",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "aba:mega:2027",
+          "code": "evidence_changed"
+        }
+      ],
+      "httpStatus": 200,
+      "finalUrl": "https://bonsaiclub-steiermark.at/index.php/events/184-bonsai-mega-event-am-mondsee",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "b9f269b67140c1c666d621a296260f5e5c79922d3426a833655000535fb20e5d",
+      "bytes": 28074,
+      "robots": "allowed",
+      "importedEventCount": 1,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": "2027-03-13"
+    },
+    {
+      "id": "nzba-hamilton-2027",
+      "organization": "New Zealand Bonsai Association",
+      "countryCodes": [
+        "NZ"
+      ],
+      "url": "https://www.bonsainz.com/events/hamilton-bonsai-exihibition-2027?format=ical",
+      "officialUrl": "https://www.bonsainz.com/events/hamilton-bonsai-exihibition-2027",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "ics",
+      "timeZone": "Pacific/Auckland",
+      "city": "Hamilton",
+      "venue": "Hamilton · venue not specified in the official calendar",
+      "eventId": "nzba:hamilton-2027",
+      "terms": {
+        "status": "public_ical_endpoint_no_general_reuse_license",
+        "policyUrls": [],
+        "handling": "Public iCalendar factual fields only."
+      },
+      "name": "New Zealand Bonsai Association",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-11-13T19:35:49Z",
+      "lastSuccessfulFetchAt": "2026-11-13T19:35:49Z",
+      "status": "error",
+      "errors": [
+        {
+          "code": "ValueError",
+          "message": "robots.txt disallows this source"
+        }
+      ],
+      "retainedLastGood": true,
+      "importedEventCount": 1,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": "2027-10-09"
+    },
+    {
+      "id": "nzba-hamilton-2028",
+      "organization": "New Zealand Bonsai Association",
+      "countryCodes": [
+        "NZ"
+      ],
+      "url": "https://www.bonsainz.com/events/hamilton-bonsai-exhibition-2028?format=ical",
+      "officialUrl": "https://www.bonsainz.com/events/hamilton-bonsai-exhibition-2028",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "ics",
+      "timeZone": "Pacific/Auckland",
+      "city": "Hamilton",
+      "venue": "Hamilton · venue not specified in the official calendar",
+      "eventId": "nzba:hamilton-2028",
+      "terms": {
+        "status": "public_ical_endpoint_no_general_reuse_license",
+        "policyUrls": [],
+        "handling": "Public iCalendar factual fields only."
+      },
+      "name": "New Zealand Bonsai Association",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-11-13T19:35:49Z",
+      "lastSuccessfulFetchAt": "2026-11-13T19:35:49Z",
+      "status": "error",
+      "errors": [
+        {
+          "code": "ValueError",
+          "message": "robots.txt disallows this source"
+        }
+      ],
+      "retainedLastGood": true,
+      "importedEventCount": 1,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": "2028-10-07"
+    },
+    {
+      "id": "saar-club",
+      "organization": "Bonsai Freunde Saar e.V.",
+      "countryCodes": [
+        "DE"
+      ],
+      "url": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.bonsaifreundesaar.de/impressum"
+        ],
+        "handling": "Only minimal public event facts and source link; no contact details, fees, photographs or full programs republished. Robots checked every run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T19:30:32Z",
+        "httpStatus": 200,
+        "robots": {
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T19:29:09Z",
+        "status": "fetched"
+      },
+      "name": "Bonsai Freunde Saar e.V.",
+      "lastAttemptAt": "2026-12-02T17:20:38Z",
+      "lastSuccessAt": "2026-12-02T17:21:59Z",
+      "lastSuccessfulFetchAt": "2026-12-02T17:21:59Z",
+      "status": "healthy",
+      "errors": [],
+      "httpStatus": 200,
+      "finalUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "contentType": "text/html;charset=utf-8",
+      "sha256": "f84191fd8b11f8980522c6741df7b7b1229df43bec6bd08d951f06311f34b897",
+      "bytes": 90266,
+      "robots": "allowed",
+      "factsVerifiedAt": "2026-11-13T19:30:32Z",
+      "importedEventCount": 4,
+      "confirmedFutureCount": 4,
+      "firstFutureDate": "2026-12-05"
+    }
+  ],
+  "events": [
+    {
+      "id": "bonsai-art:10098",
+      "title": "Workshop Bonsaischule gakko-en",
+      "startsAt": "2026-12-05",
+      "endsAt": "2026-12-05",
+      "category": "workshop",
+      "countryCode": "DE",
+      "city": "Lichtenau",
+      "venue": "Bonsaischule bonsai gakko-en, Lichtenau, 77839",
+      "officialUrl": "https://www.bonsai-art.com/veranstaltung/workshop-bonsaischule-gakko-en-6/",
+      "timeZone": "Europe/Berlin",
+      "latitude": 48.7261,
+      "longitude": 8.0049,
+      "coordinatePrecision": "postal_locality",
+      "sourceId": "bonsai-art",
+      "sourceUrl": "https://www.bonsai-art.com/veranstaltung/workshop-bonsaischule-gakko-en-6/",
+      "verifiedAt": "2026-12-02T17:20:40Z",
+      "updatedAt": "2026-12-02T17:20:40Z",
+      "aliases": [],
+      "legacyIds": [],
+      "description": "",
+      "confirmationStatus": "confirmed",
+      "eventStatus": "scheduled",
+      "internationalHighlight": false,
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "bonsai-art",
+          "url": "https://www.bonsai-art.com/veranstaltung/workshop-bonsaischule-gakko-en-6/",
+          "verifiedAt": "2026-12-02T17:20:40Z",
+          "authority": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "saar:2026-12-05",
+      "sourceId": "saar-club",
+      "title": "Arbeitstreffen Bonsai Freunde Saar",
+      "startsAt": "2026-12-05",
+      "endsAt": "2026-12-05",
+      "countryCode": "DE",
+      "city": "Saarwellingen",
+      "venue": "Kappelschule, Zum Rotwäldchen 1, Saarwellingen",
+      "timeZone": "Europe/Berlin",
+      "category": "club",
+      "officialUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "internationalHighlight": false,
+      "aliases": [
+        "Bonsai Freunde Saar"
+      ],
+      "legacyIds": [],
+      "startTime": "12:00",
+      "endTime": "16:00",
+      "latitude": 49.3543,
+      "longitude": 6.8049,
+      "coordinatePrecision": "postal_locality",
+      "coordinateSource": {
+        "provider": "https://download.geonames.org/export/zip/DE.zip",
+        "license": "CC BY 4.0",
+        "postalCode": "66793"
+      },
+      "sourceUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "verifiedAt": "2026-11-13T19:30:32Z",
+      "updatedAt": "2026-11-13T19:30:32Z",
+      "description": "",
+      "confirmationStatus": "confirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "saar-club",
+          "url": "https://www.bonsaifreundesaar.de/veranstaltungen",
+          "verifiedAt": "2026-11-13T19:30:32Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "tbs:meeting:2026-12-14",
+      "sourceId": "toronto",
+      "title": "Toronto Bonsai Society — General Meeting",
+      "startsAt": "2026-12-14",
+      "endsAt": "2026-12-14",
+      "countryCode": "CA",
+      "city": "Toronto",
+      "venue": "Toronto Botanical Garden, 777 Lawrence Ave E, Toronto",
+      "timeZone": "America/Toronto",
+      "category": "club",
+      "officialUrl": "https://torontobonsai.org/schedule/",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "latitude": 43.70643,
+      "longitude": -79.39864,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 6167865,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://torontobonsai.org/schedule/",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "unconfirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "toronto",
+          "url": "https://torontobonsai.org/schedule/",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "spsas:yearend:2026",
+      "sourceId": "singapore",
+      "title": "年尾聚会庆祝 / Year End gathering celebration",
+      "startsAt": "2026-12-27",
+      "endsAt": "2026-12-27",
+      "countryCode": "SG",
+      "city": "Singapore",
+      "venue": "Singapore Penjing & Stone Appreciation Society premises",
+      "timeZone": "Asia/Singapore",
+      "category": "club",
+      "officialUrl": "https://www.singpenjingsg.org/news-and-updates",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "startTime": "14:00",
+      "endTime": null,
+      "latitude": 1.28967,
+      "longitude": 103.85007,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 1880252,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://www.singpenjingsg.org/news-and-updates",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "confirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "singapore",
+          "url": "https://www.singpenjingsg.org/news-and-updates",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "ukba:ayrshire-winter:2027",
+      "sourceId": "ukba",
+      "title": "Ayrshire Bonsai Club Winter Image Show",
+      "startsAt": "2027-01-10",
+      "endsAt": "2027-01-10",
+      "countryCode": "GB",
+      "city": "Ayr",
+      "venue": "Alloway Village Hall, 36a Alloway, Ayr",
+      "timeZone": "Europe/London",
+      "category": "exhibition",
+      "officialUrl": "https://www.ukbonsaiassoc.org/event-calendar.html",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "startTime": "13:30",
+      "endTime": "17:00",
+      "latitude": 55.46273,
+      "longitude": -4.63393,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 2656708,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://www.ukbonsaiassoc.org/event-calendar.html",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "unconfirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "ukba",
+          "url": "https://www.ukbonsaiassoc.org/event-calendar.html",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "federation"
+        }
+      ]
+    },
+    {
+      "id": "tbs:meeting:2027-01-11",
+      "sourceId": "toronto",
+      "title": "Toronto Bonsai Society — General Meeting",
+      "startsAt": "2027-01-11",
+      "endsAt": "2027-01-11",
+      "countryCode": "CA",
+      "city": "Toronto",
+      "venue": "Toronto Botanical Garden, 777 Lawrence Ave E, Toronto",
+      "timeZone": "America/Toronto",
+      "category": "club",
+      "officialUrl": "https://torontobonsai.org/schedule/",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "latitude": 43.70643,
+      "longitude": -79.39864,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 6167865,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://torontobonsai.org/schedule/",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "unconfirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "toronto",
+          "url": "https://torontobonsai.org/schedule/",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "ube:convention:2027",
+      "sourceId": "ube",
+      "title": "Convención UBE 2027",
+      "startsAt": "2027-01-29",
+      "endsAt": "2027-01-31",
+      "countryCode": "ES",
+      "city": "Aranjuez",
+      "venue": "Centro Cultural Isabel de Farnesio, Aranjuez",
+      "timeZone": "Europe/Madrid",
+      "category": "convention",
+      "officialUrl": "https://web.ubebonsai.es/formulario-de-inscripcion/",
+      "internationalHighlight": true,
+      "aliases": [],
+      "legacyIds": [],
+      "latitude": 40.03108,
+      "longitude": -3.60246,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 3129857,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://web.ubebonsai.es/formulario-de-inscripcion/",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "unconfirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "ube",
+          "url": "https://web.ubebonsai.es/formulario-de-inscripcion/",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "pbe:2027",
+      "sourceId": "pacific-expo",
+      "title": "Pacific Bonsai Expo 2027",
+      "startsAt": "2027-02-06",
+      "endsAt": "2027-02-07",
+      "countryCode": "US",
+      "city": "Pleasanton",
+      "venue": "Alameda County Fairgrounds, Pleasanton, California",
+      "timeZone": "America/Los_Angeles",
+      "category": "exhibition",
+      "officialUrl": "https://pacificbonsaiexpo.org/pages/venue",
+      "internationalHighlight": true,
+      "aliases": [],
+      "legacyIds": [],
+      "latitude": 37.66243,
+      "longitude": -121.87468,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 5383777,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://pacificbonsaiexpo.org/pages/venue",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "confirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "pacific-expo",
+          "url": "https://pacificbonsaiexpo.org/pages/venue",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "tbs:meeting:2027-02-08",
+      "sourceId": "toronto",
+      "title": "Toronto Bonsai Society — General Meeting",
+      "startsAt": "2027-02-08",
+      "endsAt": "2027-02-08",
+      "countryCode": "CA",
+      "city": "Toronto",
+      "venue": "Toronto Botanical Garden, 777 Lawrence Ave E, Toronto",
+      "timeZone": "America/Toronto",
+      "category": "club",
+      "officialUrl": "https://torontobonsai.org/schedule/",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "latitude": 43.70643,
+      "longitude": -79.39864,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 6167865,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://torontobonsai.org/schedule/",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "unconfirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "toronto",
+          "url": "https://torontobonsai.org/schedule/",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "bab:trophy:2027",
+      "sourceId": "trophy-organizer",
+      "title": "The Trophy 2027",
+      "startsAt": "2027-02-20",
+      "endsAt": "2027-02-21",
+      "countryCode": "BE",
+      "city": "Genk",
+      "venue": "Limburghal, Jaarbeurslaan 6, 3600 Genk",
+      "timeZone": "Europe/Brussels",
+      "category": "exhibition",
+      "officialUrl": "https://bonsaiassociation.be/trophy/",
+      "internationalHighlight": true,
+      "aliases": [
+        "The Trophy",
+        "Noelanders Trophy",
+        "Trophy Show"
+      ],
+      "legacyIds": [],
+      "latitude": 50.965,
+      "longitude": 5.50082,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 2797670,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://bonsaiassociation.be/trophy/",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "unconfirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "trophy-organizer",
+          "url": "https://bonsaiassociation.be/trophy/",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "tbs:meeting:2027-03-08",
+      "sourceId": "toronto",
+      "title": "Toronto Bonsai Society — General Meeting",
+      "startsAt": "2027-03-08",
+      "endsAt": "2027-03-08",
+      "countryCode": "CA",
+      "city": "Toronto",
+      "venue": "Toronto Botanical Garden, 777 Lawrence Ave E, Toronto",
+      "timeZone": "America/Toronto",
+      "category": "club",
+      "officialUrl": "https://torontobonsai.org/schedule/",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "latitude": 43.70643,
+      "longitude": -79.39864,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 6167865,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://torontobonsai.org/schedule/",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "unconfirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "toronto",
+          "url": "https://torontobonsai.org/schedule/",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "aba:mega:2027",
+      "sourceId": "steiermark-mondsee",
+      "title": "Bonsai Mega Event am Mondsee",
+      "startsAt": "2027-03-13",
+      "endsAt": "2027-03-14",
+      "countryCode": "AT",
+      "city": "Mondsee",
+      "venue": "Schlossgalerie Mondsee, Schloßhof 5, 5310 Mondsee",
+      "timeZone": "Europe/Vienna",
+      "category": "convention",
+      "officialUrl": "https://bonsaiclub-steiermark.at/index.php/events/184-bonsai-mega-event-am-mondsee",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "sourceUrl": "https://bonsaiclub-steiermark.at/index.php/events/184-bonsai-mega-event-am-mondsee",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "unconfirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "steiermark-mondsee",
+          "url": "https://bonsaiclub-steiermark.at/index.php/events/184-bonsai-mega-event-am-mondsee",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "federation"
+        }
+      ]
+    },
+    {
+      "id": "saar:2027-03-20",
+      "sourceId": "saar-club",
+      "title": "Workshop mit Jörg Derlien (Thema frei)",
+      "startsAt": "2027-03-20",
+      "endsAt": "2027-03-20",
+      "countryCode": "DE",
+      "city": "Saarwellingen",
+      "venue": "Kappelschule, Zum Rotwäldchen 1, Saarwellingen",
+      "timeZone": "Europe/Berlin",
+      "category": "workshop",
+      "officialUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "internationalHighlight": false,
+      "aliases": [
+        "Bonsai Freunde Saar"
+      ],
+      "legacyIds": [],
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "latitude": 49.3543,
+      "longitude": 6.8049,
+      "coordinatePrecision": "postal_locality",
+      "coordinateSource": {
+        "provider": "https://download.geonames.org/export/zip/DE.zip",
+        "license": "CC BY 4.0",
+        "postalCode": "66793"
+      },
+      "sourceUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "verifiedAt": "2026-11-13T19:30:32Z",
+      "updatedAt": "2026-11-13T19:30:32Z",
+      "description": "",
+      "confirmationStatus": "confirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "saar-club",
+          "url": "https://www.bonsaifreundesaar.de/veranstaltungen",
+          "verifiedAt": "2026-11-13T19:30:32Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "bvmnl:show:2027",
+      "sourceId": "overijssel",
+      "title": "Bonsai Show 2027",
+      "startsAt": "2027-04-17",
+      "endsAt": "2027-04-17",
+      "countryCode": "NL",
+      "city": "Leersum",
+      "venue": "De Binder, Hoflaan 29, 3956 ED Leersum",
+      "timeZone": "Europe/Amsterdam",
+      "category": "exhibition",
+      "officialUrl": "https://www.bonsai-overijssel.nl/Agenda/",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "latitude": 52.01167,
+      "longitude": 5.42778,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 2751801,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://www.bonsai-overijssel.nl/Agenda/",
+      "verifiedAt": "2026-11-13T19:34:22Z",
+      "updatedAt": "2026-11-13T19:34:22Z",
+      "description": "",
+      "confirmationStatus": "unconfirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "overijssel",
+          "url": "https://www.bonsai-overijssel.nl/Agenda/",
+          "verifiedAt": "2026-11-13T19:34:22Z",
+          "authority": "federation"
+        }
+      ]
+    },
+    {
+      "id": "longvalley:boerse:2027",
+      "sourceId": "long-valley",
+      "title": "Bonsai Börse Langenthal",
+      "startsAt": "2027-04-17",
+      "endsAt": "2027-04-18",
+      "countryCode": "CH",
+      "city": "Langenthal",
+      "venue": "Markthalle, Herzogstrasse 8, Langenthal",
+      "timeZone": "Europe/Zurich",
+      "category": "market",
+      "officialUrl": "https://www.bonsailongvalley.ch/bonsaiboerse",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "latitude": 47.21526,
+      "longitude": 7.79607,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 2660034,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://www.bonsailongvalley.ch/bonsaiboerse",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "confirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "long-valley",
+          "url": "https://www.bonsailongvalley.ch/bonsaiboerse",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "aabc:39:2027",
+      "sourceId": "illawarra",
+      "title": "39th AABC National Bonsai Convention",
+      "startsAt": "2027-05-21",
+      "endsAt": "2027-05-24",
+      "countryCode": "AU",
+      "city": "Prestons",
+      "venue": "Liverpool Catholic Club, Prestons, New South Wales",
+      "timeZone": "Australia/Sydney",
+      "category": "convention",
+      "officialUrl": "https://www.illawarrabonsaisociety.org/2027-aabc-national-bonsai-convention",
+      "internationalHighlight": true,
+      "aliases": [],
+      "legacyIds": [],
+      "latitude": -33.94185,
+      "longitude": 150.8717,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 8347914,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://www.illawarrabonsaisociety.org/2027-aabc-national-bonsai-convention",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "confirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "illawarra",
+          "url": "https://www.illawarrabonsaisociety.org/2027-aabc-national-bonsai-convention",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "bonsai-art:11188",
+      "title": "Bayerische Bonsaitage 2027",
+      "startsAt": "2027-06-12",
+      "endsAt": "2027-06-13",
+      "category": "exhibition",
+      "countryCode": "DE",
+      "city": "Burghausen",
+      "venue": "Bürgerhaus Burghausen, Burghausen, 84489",
+      "officialUrl": "https://www.bonsai-art.com/veranstaltung/bayerische-bonsaitage-2027/",
+      "timeZone": "Europe/Berlin",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "latitude": 48.1693,
+      "longitude": 12.8314,
+      "coordinatePrecision": "postal_locality",
+      "sourceId": "bonsai-art",
+      "sourceUrl": "https://www.bonsai-art.com/veranstaltung/bayerische-bonsaitage-2027/",
+      "verifiedAt": "2026-12-02T17:20:40Z",
+      "updatedAt": "2026-12-02T17:20:40Z",
+      "aliases": [],
+      "legacyIds": [],
+      "description": "",
+      "confirmationStatus": "confirmed",
+      "eventStatus": "scheduled",
+      "internationalHighlight": false,
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "bonsai-art",
+          "url": "https://www.bonsai-art.com/veranstaltung/bayerische-bonsaitage-2027/",
+          "verifiedAt": "2026-12-02T17:20:40Z",
+          "authority": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "saar:2027-06-12",
+      "sourceId": "saar-club",
+      "title": "Workshop mit Jörg Derlien (Thema frei)",
+      "startsAt": "2027-06-12",
+      "endsAt": "2027-06-12",
+      "countryCode": "DE",
+      "city": "Saarwellingen",
+      "venue": "Kappelschule, Zum Rotwäldchen 1, Saarwellingen",
+      "timeZone": "Europe/Berlin",
+      "category": "workshop",
+      "officialUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "internationalHighlight": false,
+      "aliases": [
+        "Bonsai Freunde Saar"
+      ],
+      "legacyIds": [],
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "latitude": 49.3543,
+      "longitude": 6.8049,
+      "coordinatePrecision": "postal_locality",
+      "coordinateSource": {
+        "provider": "https://download.geonames.org/export/zip/DE.zip",
+        "license": "CC BY 4.0",
+        "postalCode": "66793"
+      },
+      "sourceUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "verifiedAt": "2026-11-13T19:30:32Z",
+      "updatedAt": "2026-11-13T19:30:32Z",
+      "description": "",
+      "confirmationStatus": "confirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "saar-club",
+          "url": "https://www.bonsaifreundesaar.de/veranstaltungen",
+          "verifiedAt": "2026-11-13T19:30:32Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "saar:2027-09-25",
+      "sourceId": "saar-club",
+      "title": "Workshop mit Jörg Derlien (Thema frei)",
+      "startsAt": "2027-09-25",
+      "endsAt": "2027-09-25",
+      "countryCode": "DE",
+      "city": "Saarwellingen",
+      "venue": "Kappelschule, Zum Rotwäldchen 1, Saarwellingen",
+      "timeZone": "Europe/Berlin",
+      "category": "workshop",
+      "officialUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "internationalHighlight": false,
+      "aliases": [
+        "Bonsai Freunde Saar"
+      ],
+      "legacyIds": [],
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "latitude": 49.3543,
+      "longitude": 6.8049,
+      "coordinatePrecision": "postal_locality",
+      "coordinateSource": {
+        "provider": "https://download.geonames.org/export/zip/DE.zip",
+        "license": "CC BY 4.0",
+        "postalCode": "66793"
+      },
+      "sourceUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "verifiedAt": "2026-11-13T19:30:32Z",
+      "updatedAt": "2026-11-13T19:30:32Z",
+      "description": "",
+      "confirmationStatus": "confirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "saar-club",
+          "url": "https://www.bonsaifreundesaar.de/veranstaltungen",
+          "verifiedAt": "2026-11-13T19:30:32Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "nzba:hamilton-2027",
+      "title": "Hamilton Bonsai Exhibition 2027",
+      "startsAt": "2027-10-09",
+      "endsAt": "2027-10-10",
+      "startTime": "09:00",
+      "endTime": "15:00",
+      "timeZone": "Pacific/Auckland",
+      "countryCode": "NZ",
+      "city": "Hamilton",
+      "venue": "Hamilton · venue not specified in the official calendar",
+      "category": "exhibition",
+      "officialUrl": "https://www.bonsainz.com/events/hamilton-bonsai-exihibition-2027",
+      "eventStatus": "scheduled",
+      "sourceId": "nzba-hamilton-2027",
+      "sourceUrl": "https://www.bonsainz.com/events/hamilton-bonsai-exihibition-2027",
+      "verifiedAt": "2026-11-13T19:35:49Z",
+      "updatedAt": "2026-11-13T19:35:49Z",
+      "aliases": [],
+      "legacyIds": [],
+      "description": "",
+      "confirmationStatus": "unconfirmed",
+      "internationalHighlight": false,
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "nzba-hamilton-2027",
+          "url": "https://www.bonsainz.com/events/hamilton-bonsai-exihibition-2027",
+          "verifiedAt": "2026-11-13T19:35:49Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "ffb:congres:38:2027",
+      "sourceId": "ffb",
+      "title": "38ème Congrès National Fédération Française de Bonsaï",
+      "startsAt": "2027-10-16",
+      "endsAt": "2027-10-17",
+      "countryCode": "FR",
+      "city": "Bagnoles-de-l'Orne",
+      "venue": "Bagnoles-de-l'Orne · venue details pending",
+      "timeZone": "Europe/Paris",
+      "category": "convention",
+      "officialUrl": "https://ffbonsai.com/evenements-de-la-federation-de-bonsai/",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "latitude": 48.5572,
+      "longitude": -0.41383,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 3035404,
+        "license": "CC BY 4.0"
+      },
+      "sourceUrl": "https://ffbonsai.com/evenements-de-la-federation-de-bonsai/",
+      "verifiedAt": "2026-11-13T19:06:58Z",
+      "updatedAt": "2026-11-13T19:06:58Z",
+      "description": "",
+      "confirmationStatus": "confirmed",
+      "eventStatus": "scheduled",
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "ffb",
+          "url": "https://ffbonsai.com/evenements-de-la-federation-de-bonsai/",
+          "verifiedAt": "2026-11-13T19:06:58Z",
+          "authority": "organizer"
+        }
+      ]
+    },
+    {
+      "id": "nzba:hamilton-2028",
+      "title": "Hamilton Bonsai Exhibition 2028",
+      "startsAt": "2028-10-07",
+      "endsAt": "2028-10-08",
+      "startTime": "09:00",
+      "endTime": "15:00",
+      "timeZone": "Pacific/Auckland",
+      "countryCode": "NZ",
+      "city": "Hamilton",
+      "venue": "Hamilton · venue not specified in the official calendar",
+      "category": "exhibition",
+      "officialUrl": "https://www.bonsainz.com/events/hamilton-bonsai-exhibition-2028",
+      "eventStatus": "scheduled",
+      "sourceId": "nzba-hamilton-2028",
+      "sourceUrl": "https://www.bonsainz.com/events/hamilton-bonsai-exhibition-2028",
+      "verifiedAt": "2026-11-13T19:35:49Z",
+      "updatedAt": "2026-11-13T19:35:49Z",
+      "aliases": [],
+      "legacyIds": [],
+      "description": "",
+      "confirmationStatus": "unconfirmed",
+      "internationalHighlight": false,
+      "conflicts": [],
+      "sourceRefs": [
+        {
+          "sourceId": "nzba-hamilton-2028",
+          "url": "https://www.bonsainz.com/events/hamilton-bonsai-exhibition-2028",
+          "verifiedAt": "2026-11-13T19:35:49Z",
+          "authority": "organizer"
+        }
+      ]
+    }
+  ],
+  "targetMarkets": [
+    {
+      "countryCode": "DE",
+      "name": "Germany",
+      "continent": "Europe",
+      "uiLanguages": [
+        "de"
+      ]
+    },
+    {
+      "countryCode": "AT",
+      "name": "Austria",
+      "continent": "Europe",
+      "uiLanguages": [
+        "de"
+      ]
+    },
+    {
+      "countryCode": "CH",
+      "name": "Switzerland",
+      "continent": "Europe",
+      "uiLanguages": [
+        "de",
+        "fr",
+        "it"
+      ]
+    },
+    {
+      "countryCode": "GB",
+      "name": "United Kingdom",
+      "continent": "Europe",
+      "uiLanguages": [
+        "en"
+      ]
+    },
+    {
+      "countryCode": "IE",
+      "name": "Ireland",
+      "continent": "Europe",
+      "uiLanguages": [
+        "en"
+      ]
+    },
+    {
+      "countryCode": "US",
+      "name": "United States",
+      "continent": "North America",
+      "uiLanguages": [
+        "en",
+        "es"
+      ]
+    },
+    {
+      "countryCode": "CA",
+      "name": "Canada",
+      "continent": "North America",
+      "uiLanguages": [
+        "en",
+        "fr"
+      ]
+    },
+    {
+      "countryCode": "AU",
+      "name": "Australia",
+      "continent": "Oceania",
+      "uiLanguages": [
+        "en"
+      ]
+    },
+    {
+      "countryCode": "NZ",
+      "name": "New Zealand",
+      "continent": "Oceania",
+      "uiLanguages": [
+        "en"
+      ]
+    },
+    {
+      "countryCode": "ZA",
+      "name": "South Africa",
+      "continent": "Africa",
+      "uiLanguages": [
+        "en"
+      ]
+    },
+    {
+      "countryCode": "IN",
+      "name": "India",
+      "continent": "Asia",
+      "uiLanguages": [
+        "en"
+      ]
+    },
+    {
+      "countryCode": "ES",
+      "name": "Spain",
+      "continent": "Europe",
+      "uiLanguages": [
+        "es"
+      ]
+    },
+    {
+      "countryCode": "MX",
+      "name": "Mexico",
+      "continent": "North America",
+      "uiLanguages": [
+        "es"
+      ]
+    },
+    {
+      "countryCode": "AR",
+      "name": "Argentina",
+      "continent": "South America",
+      "uiLanguages": [
+        "es"
+      ]
+    },
+    {
+      "countryCode": "CL",
+      "name": "Chile",
+      "continent": "South America",
+      "uiLanguages": [
+        "es"
+      ]
+    },
+    {
+      "countryCode": "CO",
+      "name": "Colombia",
+      "continent": "South America",
+      "uiLanguages": [
+        "es"
+      ]
+    },
+    {
+      "countryCode": "PT",
+      "name": "Portugal",
+      "continent": "Europe",
+      "uiLanguages": [
+        "pt"
+      ]
+    },
+    {
+      "countryCode": "BR",
+      "name": "Brazil",
+      "continent": "South America",
+      "uiLanguages": [
+        "pt"
+      ]
+    },
+    {
+      "countryCode": "FR",
+      "name": "France",
+      "continent": "Europe",
+      "uiLanguages": [
+        "fr"
+      ]
+    },
+    {
+      "countryCode": "BE",
+      "name": "Belgium",
+      "continent": "Europe",
+      "uiLanguages": [
+        "nl",
+        "fr",
+        "de"
+      ]
+    },
+    {
+      "countryCode": "IT",
+      "name": "Italy",
+      "continent": "Europe",
+      "uiLanguages": [
+        "it"
+      ]
+    },
+    {
+      "countryCode": "NL",
+      "name": "Netherlands",
+      "continent": "Europe",
+      "uiLanguages": [
+        "nl"
+      ]
+    },
+    {
+      "countryCode": "PL",
+      "name": "Poland",
+      "continent": "Europe",
+      "uiLanguages": [
+        "pl"
+      ]
+    },
+    {
+      "countryCode": "JP",
+      "name": "Japan",
+      "continent": "Asia",
+      "uiLanguages": [
+        "ja"
+      ]
+    },
+    {
+      "countryCode": "CN",
+      "name": "China",
+      "continent": "Asia",
+      "uiLanguages": [
+        "zh-Hans"
+      ]
+    },
+    {
+      "countryCode": "SG",
+      "name": "Singapore",
+      "continent": "Asia",
+      "uiLanguages": [
+        "en",
+        "zh-Hans"
+      ]
+    }
+  ],
+  "countryCoverage": [
+    {
+      "countryCode": "DE",
+      "name": "Germany",
+      "continent": "Europe",
+      "uiLanguages": [
+        "de"
+      ],
+      "sourceIds": [
+        "bonsai-art",
+        "saar-club"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 2,
+      "confirmedFutureCount": 6,
+      "firstFutureDate": "2026-12-05",
+      "gap": null
+    },
+    {
+      "countryCode": "AT",
+      "name": "Austria",
+      "continent": "Europe",
+      "uiLanguages": [
+        "de"
+      ],
+      "sourceIds": [
+        "aba",
+        "steiermark-mondsee"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "CH",
+      "name": "Switzerland",
+      "continent": "Europe",
+      "uiLanguages": [
+        "de",
+        "fr",
+        "it"
+      ],
+      "sourceIds": [
+        "long-valley"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-04-17",
+      "gap": null
+    },
+    {
+      "countryCode": "GB",
+      "name": "United Kingdom",
+      "continent": "Europe",
+      "uiLanguages": [
+        "en"
+      ],
+      "sourceIds": [
+        "ukba"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "IE",
+      "name": "Ireland",
+      "continent": "Europe",
+      "uiLanguages": [
+        "en"
+      ],
+      "sourceIds": [
+        "irish-iba"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "US",
+      "name": "United States",
+      "continent": "North America",
+      "uiLanguages": [
+        "en",
+        "es"
+      ],
+      "sourceIds": [
+        "pacific-expo"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-02-06",
+      "gap": null
+    },
+    {
+      "countryCode": "CA",
+      "name": "Canada",
+      "continent": "North America",
+      "uiLanguages": [
+        "en",
+        "fr"
+      ],
+      "sourceIds": [
+        "toronto"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "AU",
+      "name": "Australia",
+      "continent": "Oceania",
+      "uiLanguages": [
+        "en"
+      ],
+      "sourceIds": [
+        "illawarra",
+        "nzba"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-05-21",
+      "gap": null
+    },
+    {
+      "countryCode": "NZ",
+      "name": "New Zealand",
+      "continent": "Oceania",
+      "uiLanguages": [
+        "en"
+      ],
+      "sourceIds": [
+        "nzba",
+        "nzba-ics",
+        "nzba-hamilton-2027",
+        "nzba-hamilton-2028"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "ZA",
+      "name": "South Africa",
+      "continent": "Africa",
+      "uiLanguages": [
+        "en"
+      ],
+      "sourceIds": [
+        "za-workshop"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "IN",
+      "name": "India",
+      "continent": "Asia",
+      "uiLanguages": [
+        "en"
+      ],
+      "sourceIds": [
+        "wbff-india"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "ES",
+      "name": "Spain",
+      "continent": "Europe",
+      "uiLanguages": [
+        "es"
+      ],
+      "sourceIds": [
+        "ube",
+        "wbff-global"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "MX",
+      "name": "Mexico",
+      "continent": "North America",
+      "uiLanguages": [
+        "es"
+      ],
+      "sourceIds": [
+        "felab"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "AR",
+      "name": "Argentina",
+      "continent": "South America",
+      "uiLanguages": [
+        "es"
+      ],
+      "sourceIds": [
+        "felab"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "CL",
+      "name": "Chile",
+      "continent": "South America",
+      "uiLanguages": [
+        "es"
+      ],
+      "sourceIds": [
+        "felab"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "CO",
+      "name": "Colombia",
+      "continent": "South America",
+      "uiLanguages": [
+        "es"
+      ],
+      "sourceIds": [
+        "felab"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "PT",
+      "name": "Portugal",
+      "continent": "Europe",
+      "uiLanguages": [
+        "pt"
+      ],
+      "sourceIds": [
+        "porto"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "BR",
+      "name": "Brazil",
+      "continent": "South America",
+      "uiLanguages": [
+        "pt"
+      ],
+      "sourceIds": [
+        "felab",
+        "wbff-global"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "FR",
+      "name": "France",
+      "continent": "Europe",
+      "uiLanguages": [
+        "fr"
+      ],
+      "sourceIds": [
+        "ffb"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-10-16",
+      "gap": null
+    },
+    {
+      "countryCode": "BE",
+      "name": "Belgium",
+      "continent": "Europe",
+      "uiLanguages": [
+        "nl",
+        "fr",
+        "de"
+      ],
+      "sourceIds": [
+        "trophy-venue",
+        "trophy-organizer",
+        "wbff-global"
+      ],
+      "reachableSources": 3,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "IT",
+      "name": "Italy",
+      "continent": "Europe",
+      "uiLanguages": [
+        "it"
+      ],
+      "sourceIds": [
+        "ubi"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "NL",
+      "name": "Netherlands",
+      "continent": "Europe",
+      "uiLanguages": [
+        "nl"
+      ],
+      "sourceIds": [
+        "overijssel",
+        "wbff-global"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "PL",
+      "name": "Poland",
+      "continent": "Europe",
+      "uiLanguages": [
+        "pl"
+      ],
+      "sourceIds": [
+        "polish-association"
+      ],
+      "reachableSources": 0,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "JP",
+      "name": "Japan",
+      "continent": "Asia",
+      "uiLanguages": [
+        "ja"
+      ],
+      "sourceIds": [
+        "taikanten",
+        "kokufu",
+        "wbff-global"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "CN",
+      "name": "China",
+      "continent": "Asia",
+      "uiLanguages": [
+        "zh-Hans"
+      ],
+      "sourceIds": [
+        "wbff-china",
+        "wbff-global"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "SG",
+      "name": "Singapore",
+      "continent": "Asia",
+      "uiLanguages": [
+        "en",
+        "zh-Hans"
+      ],
+      "sourceIds": [
+        "singapore"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2026-12-27",
+      "gap": null
+    }
+  ],
+  "scope": "Initial explicit target markets; selected verified records, not exhaustive worldwide coverage.",
+  "syntheticFixture": false,
+  "intentionalEmpty": false,
+  "coordinateAttribution": "City/postal centroids: GeoNames via Open-Meteo, CC BY 4.0; exact source coordinates where indicated."
+}
