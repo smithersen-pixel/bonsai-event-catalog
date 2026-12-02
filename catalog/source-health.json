@@ -1,7 +1,7 @@
 {
-  "sourceRevision": "76a09b8b1c93db4cb1874195d56dcd7fc3fd2148",
-  "updatedAt": "2026-12-02T17:36:24Z",
-  "catalogVersion": "2026-12-02.1796233059",
+  "sourceRevision": "c2f5079c2ef808fae090de113ff7c8da52486fff",
+  "updatedAt": "2026-12-02T17:43:04Z",
+  "catalogVersion": "2026-12-02.1796233461",
   "alerts": [
     {
       "sourceId": "aba",
@@ -32,16 +32,6 @@
       "sourceId": "felab",
       "status": "gap",
       "errors": []
-    },
-    {
-      "sourceId": "ffb",
-      "status": "error",
-      "errors": [
-        {
-          "code": "HTTPError",
-          "message": "HTTP Error 500: Internal Server Error"
-        }
-      ]
     },
     {
       "sourceId": "trophy-venue",
@@ -414,13 +404,14 @@
         "fr"
       ],
       "sourceIds": [
-        "ffb"
+        "ffb",
+        "beautiran"
       ],
-      "reachableSources": 0,
-      "functionalImportSources": 0,
-      "confirmedFutureCount": 0,
-      "firstFutureDate": null,
-      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+      "reachableSources": 2,
+      "functionalImportSources": 2,
+      "confirmedFutureCount": 2,
+      "firstFutureDate": "2027-02-06",
+      "gap": null
     },
     {
       "countryCode": "BE",
@@ -486,13 +477,14 @@
       ],
       "sourceIds": [
         "polish-association",
-        "powsin"
+        "powsin",
+        "wfs-warsaw"
       ],
-      "reachableSources": 1,
-      "functionalImportSources": 0,
-      "confirmedFutureCount": 0,
-      "firstFutureDate": null,
-      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+      "reachableSources": 2,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-02-26",
+      "gap": null
     },
     {
       "countryCode": "JP",
