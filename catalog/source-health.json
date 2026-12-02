@@ -1,0 +1,551 @@
+{
+  "sourceRevision": "76a09b8b1c93db4cb1874195d56dcd7fc3fd2148",
+  "updatedAt": "2026-12-02T17:36:24Z",
+  "catalogVersion": "2026-12-02.1796233059",
+  "alerts": [
+    {
+      "sourceId": "aba",
+      "status": "gap",
+      "errors": []
+    },
+    {
+      "sourceId": "irish-iba",
+      "status": "gap",
+      "errors": []
+    },
+    {
+      "sourceId": "nzba",
+      "status": "gap",
+      "errors": []
+    },
+    {
+      "sourceId": "za-workshop",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "bonsaitree:pine:2026-11-28",
+          "code": "evidence_changed"
+        }
+      ]
+    },
+    {
+      "sourceId": "felab",
+      "status": "gap",
+      "errors": []
+    },
+    {
+      "sourceId": "ffb",
+      "status": "error",
+      "errors": [
+        {
+          "code": "HTTPError",
+          "message": "HTTP Error 500: Internal Server Error"
+        }
+      ]
+    },
+    {
+      "sourceId": "trophy-venue",
+      "status": "gap",
+      "errors": []
+    },
+    {
+      "sourceId": "ubi",
+      "status": "gap",
+      "errors": []
+    },
+    {
+      "sourceId": "polish-association",
+      "status": "error",
+      "errors": [
+        {
+          "code": "URLError",
+          "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+        }
+      ]
+    },
+    {
+      "sourceId": "taikanten",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "taikanten:46:2026",
+          "code": "evidence_changed"
+        }
+      ]
+    },
+    {
+      "sourceId": "kokufu",
+      "status": "error",
+      "errors": [
+        {
+          "code": "URLError",
+          "message": "<urlopen error timed out>"
+        }
+      ]
+    },
+    {
+      "sourceId": "wbff-china",
+      "status": "gap",
+      "errors": []
+    },
+    {
+      "sourceId": "wbff-india",
+      "status": "gap",
+      "errors": []
+    },
+    {
+      "sourceId": "wbff-global",
+      "status": "gap",
+      "errors": []
+    },
+    {
+      "sourceId": "powsin",
+      "status": "gap",
+      "errors": []
+    }
+  ],
+  "countryCoverage": [
+    {
+      "countryCode": "DE",
+      "name": "Germany",
+      "continent": "Europe",
+      "uiLanguages": [
+        "de"
+      ],
+      "sourceIds": [
+        "bonsai-art",
+        "saar-club"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 2,
+      "confirmedFutureCount": 6,
+      "firstFutureDate": "2026-12-05",
+      "gap": null
+    },
+    {
+      "countryCode": "AT",
+      "name": "Austria",
+      "continent": "Europe",
+      "uiLanguages": [
+        "de"
+      ],
+      "sourceIds": [
+        "aba",
+        "steiermark-mondsee"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-03-13",
+      "gap": null
+    },
+    {
+      "countryCode": "CH",
+      "name": "Switzerland",
+      "continent": "Europe",
+      "uiLanguages": [
+        "de",
+        "fr",
+        "it"
+      ],
+      "sourceIds": [
+        "long-valley"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-04-17",
+      "gap": null
+    },
+    {
+      "countryCode": "GB",
+      "name": "United Kingdom",
+      "continent": "Europe",
+      "uiLanguages": [
+        "en"
+      ],
+      "sourceIds": [
+        "ukba"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-01-10",
+      "gap": null
+    },
+    {
+      "countryCode": "IE",
+      "name": "Ireland",
+      "continent": "Europe",
+      "uiLanguages": [
+        "en"
+      ],
+      "sourceIds": [
+        "irish-iba"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "US",
+      "name": "United States",
+      "continent": "North America",
+      "uiLanguages": [
+        "en",
+        "es"
+      ],
+      "sourceIds": [
+        "pacific-expo"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-02-06",
+      "gap": null
+    },
+    {
+      "countryCode": "CA",
+      "name": "Canada",
+      "continent": "North America",
+      "uiLanguages": [
+        "en",
+        "fr"
+      ],
+      "sourceIds": [
+        "toronto"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 4,
+      "firstFutureDate": "2026-12-14",
+      "gap": null
+    },
+    {
+      "countryCode": "AU",
+      "name": "Australia",
+      "continent": "Oceania",
+      "uiLanguages": [
+        "en"
+      ],
+      "sourceIds": [
+        "illawarra",
+        "nzba"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-05-21",
+      "gap": null
+    },
+    {
+      "countryCode": "NZ",
+      "name": "New Zealand",
+      "continent": "Oceania",
+      "uiLanguages": [
+        "en"
+      ],
+      "sourceIds": [
+        "nzba",
+        "nzba-ics",
+        "nzba-hamilton-2027",
+        "nzba-hamilton-2028"
+      ],
+      "reachableSources": 4,
+      "functionalImportSources": 2,
+      "confirmedFutureCount": 2,
+      "firstFutureDate": "2027-10-09",
+      "gap": null
+    },
+    {
+      "countryCode": "ZA",
+      "name": "South Africa",
+      "continent": "Africa",
+      "uiLanguages": [
+        "en"
+      ],
+      "sourceIds": [
+        "za-workshop"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "IN",
+      "name": "India",
+      "continent": "Asia",
+      "uiLanguages": [
+        "en"
+      ],
+      "sourceIds": [
+        "wbff-india"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "ES",
+      "name": "Spain",
+      "continent": "Europe",
+      "uiLanguages": [
+        "es"
+      ],
+      "sourceIds": [
+        "ube",
+        "wbff-global"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-01-29",
+      "gap": null
+    },
+    {
+      "countryCode": "MX",
+      "name": "Mexico",
+      "continent": "North America",
+      "uiLanguages": [
+        "es"
+      ],
+      "sourceIds": [
+        "felab"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "AR",
+      "name": "Argentina",
+      "continent": "South America",
+      "uiLanguages": [
+        "es"
+      ],
+      "sourceIds": [
+        "felab"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "CL",
+      "name": "Chile",
+      "continent": "South America",
+      "uiLanguages": [
+        "es"
+      ],
+      "sourceIds": [
+        "felab"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "CO",
+      "name": "Colombia",
+      "continent": "South America",
+      "uiLanguages": [
+        "es"
+      ],
+      "sourceIds": [
+        "felab"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "PT",
+      "name": "Portugal",
+      "continent": "Europe",
+      "uiLanguages": [
+        "pt"
+      ],
+      "sourceIds": [
+        "porto",
+        "serralves"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2026-12-13",
+      "gap": null
+    },
+    {
+      "countryCode": "BR",
+      "name": "Brazil",
+      "continent": "South America",
+      "uiLanguages": [
+        "pt"
+      ],
+      "sourceIds": [
+        "felab",
+        "wbff-global"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "FR",
+      "name": "France",
+      "continent": "Europe",
+      "uiLanguages": [
+        "fr"
+      ],
+      "sourceIds": [
+        "ffb"
+      ],
+      "reachableSources": 0,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "BE",
+      "name": "Belgium",
+      "continent": "Europe",
+      "uiLanguages": [
+        "nl",
+        "fr",
+        "de"
+      ],
+      "sourceIds": [
+        "trophy-venue",
+        "trophy-organizer",
+        "wbff-global"
+      ],
+      "reachableSources": 3,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-02-20",
+      "gap": null
+    },
+    {
+      "countryCode": "IT",
+      "name": "Italy",
+      "continent": "Europe",
+      "uiLanguages": [
+        "it"
+      ],
+      "sourceIds": [
+        "ubi",
+        "bci-italy",
+        "biella"
+      ],
+      "reachableSources": 3,
+      "functionalImportSources": 2,
+      "confirmedFutureCount": 2,
+      "firstFutureDate": "2027-01-23",
+      "gap": null
+    },
+    {
+      "countryCode": "NL",
+      "name": "Netherlands",
+      "continent": "Europe",
+      "uiLanguages": [
+        "nl"
+      ],
+      "sourceIds": [
+        "overijssel",
+        "wbff-global"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-04-17",
+      "gap": null
+    },
+    {
+      "countryCode": "PL",
+      "name": "Poland",
+      "continent": "Europe",
+      "uiLanguages": [
+        "pl"
+      ],
+      "sourceIds": [
+        "polish-association",
+        "powsin"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "JP",
+      "name": "Japan",
+      "continent": "Asia",
+      "uiLanguages": [
+        "ja"
+      ],
+      "sourceIds": [
+        "taikanten",
+        "kokufu",
+        "wbff-global",
+        "gafu"
+      ],
+      "reachableSources": 3,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-01-08",
+      "gap": null
+    },
+    {
+      "countryCode": "CN",
+      "name": "China",
+      "continent": "Asia",
+      "uiLanguages": [
+        "zh-Hans"
+      ],
+      "sourceIds": [
+        "wbff-china",
+        "wbff-global"
+      ],
+      "reachableSources": 2,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+    },
+    {
+      "countryCode": "SG",
+      "name": "Singapore",
+      "continent": "Asia",
+      "uiLanguages": [
+        "en",
+        "zh-Hans"
+      ],
+      "sourceIds": [
+        "singapore"
+      ],
+      "reachableSources": 1,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2026-12-27",
+      "gap": null
+    }
+  ]
+}
