@@ -62,7 +62,7 @@ def publish(work: Path, credential_helper: Path | None, force: bool) -> None:
     old.write_bytes(catalog.encoded(remote_catalog))
     report = catalog.run(argparse.Namespace(config=work / "sources.json", curated=work / "curated-events.json",
         markets=work / "markets.json", output=out, state=state, previous=old, previous_feed=None,
-        report=work / "report.json", evidence=work / "evidence", fixture_dir=None, accept_count_drop=False,
+        report=str(work / "report.json"), evidence=work / "evidence", fixture_dir=None, accept_count_drop=False,
         sequence=None, version=None, bundled=None))
     status_file.write_bytes(catalog.encoded({"sourceRevision":registry_commit, "updatedAt":report["attemptedAt"],
         "catalogVersion":report["version"], "alerts":report["alerts"], "countryCoverage":report["countryCoverage"]}))
