@@ -47,6 +47,16 @@ class PipelineTest(unittest.TestCase):
         self.assertEqual(events[0]['verifiedAt'], NOW)
         self.assertEqual(events[0]['confirmationStatus'], 'confirmed')
 
+    def test_venue_and_bonsai_program_outside_reviewed_date_remain_required(self):
+        data = record(evidenceRegion={'start': 'Annual Show', 'end': 'Tickets'},
+                      pageEvidence=['Bonsai zone', 'Park Hall'])
+        for extra, expected in [('Bonsai zone Park Hall', 'confirmed'),
+                                ('Park Hall', 'unconfirmed'), ('Bonsai zone', 'unconfirmed')]:
+            page = ('Annual Show 9–10 October 2027 Tickets ' + extra).encode()
+            events, _ = curated(SOURCE, page, [data], NOW)
+            self.assertEqual(events[0]['confirmationStatus'], expected)
+            self.assertNotIn('pageEvidence', events[0])
+
     def test_changed_date_is_unconfirmed_and_old_verification_retained(self):
         events, errors = curated(SOURCE, b'<h1>Annual Show</h1><p>16-17 October 2027</p>', [record()], NOW)
         self.assertEqual(events[0]['confirmationStatus'], 'unconfirmed')

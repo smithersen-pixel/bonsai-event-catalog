@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-13",
+  "reviewedAt": "2026-12-02",
   "sources": [
     {
       "id": "bonsai-art",
@@ -1040,6 +1040,46 @@
       "priority": 10,
       "authority": "organizer",
       "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      }
+    },
+    {
+      "id": "beautiran",
+      "organization": "Bonsaï en Fête",
+      "countryCodes": [
+        "FR"
+      ],
+      "url": "https://www.bonsaienfete.fr/event-list",
+      "allowedHosts": [
+        "www.bonsaienfete.fr"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      }
+    },
+    {
+      "id": "wfs-warsaw",
+      "organization": "World Flower Show · eBilet",
+      "countryCodes": [
+        "PL"
+      ],
+      "url": "https://www.ebilet.pl/biznes/wystawa/swiatowa-wystawa-roslin?city=Warszawa",
+      "allowedHosts": [
+        "www.ebilet.pl"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "editorial",
+      "adapter": "curated-evidence",
       "terms": {
         "status": "reuse_permission_not_established",
         "policyUrls": [],

@@ -183,7 +183,7 @@ def provenance(event, source, verified):
     result.setdefault('conflicts', [])
     result['sourceRefs'] = [{'sourceId': source['id'], 'url': event.get('officialUrl', source['url']),
                              'verifiedAt': verified, 'authority': source['authority']}]
-    for key in ('evidence', 'manualVerifiedAt', 'dedupeKey', 'reviewedContentFingerprint', 'evidenceRegion'):
+    for key in ('evidence', 'manualVerifiedAt', 'dedupeKey', 'reviewedContentFingerprint', 'evidenceRegion', 'pageEvidence'):
         result.pop(key, None)
     return result
 
@@ -195,6 +195,7 @@ def curated(source, raw, records, now):
         evidence = record.get('evidence', [])
         reviewed = reviewed_text(document, record)
         valid = (bool(reviewed) and bool(evidence) and all(normalize(anchor) in reviewed for anchor in evidence)
+                 and all(normalize(anchor) in normalize(document) for anchor in record.get('pageEvidence', []))
                  and record.get('reviewedContentFingerprint') == fingerprint(reviewed))
         reviewed = record['manualVerifiedAt']
         age = datetime.fromisoformat(now.replace('Z', '+00:00')) - datetime.fromisoformat(reviewed.replace('Z', '+00:00'))

@@ -811,6 +811,58 @@
       ],
       "manualVerifiedAt": "2026-12-02T17:30:11Z",
       "reviewedContentFingerprint": "f58c8292d60ef56a2cc18099aafa2e368a5480a15a64167103e1701c7f13bd1e"
+    },
+    {
+      "id": "beautiran:2027-02-06",
+      "sourceId": "beautiran",
+      "title": "Bonsaï en Fête – 7ème édition",
+      "startsAt": "2027-02-06",
+      "endsAt": "2027-02-07",
+      "countryCode": "FR",
+      "city": "Beautiran",
+      "venue": "Ô Garden Design",
+      "timeZone": "Europe/Paris",
+      "category": "exhibition",
+      "officialUrl": "https://www.bonsaienfete.fr/event-list",
+      "evidence": [
+        "06 févr. 2027",
+        "07 févr. 2027",
+        "33640 Beautiran, France"
+      ],
+      "evidenceRegion": {
+        "start": "Bonsaï en Fête 7ème édition - 6 & 7 Février",
+        "end": "The Trophy 2027 - 20 & 21 Février"
+      },
+      "manualVerifiedAt": "2026-12-02T17:42:32Z",
+      "reviewedContentFingerprint": "308de930bf0a7d4b07c8b09eb8b5f83b86212a36fd75c25fd658b954240de955"
+    },
+    {
+      "id": "wfs-warsaw:2027-02-26",
+      "sourceId": "wfs-warsaw",
+      "title": "World Flower Show – Światowa Wystawa Orchidei, Bonsai i Sukulentów",
+      "startsAt": "2027-02-26",
+      "endsAt": "2027-02-28",
+      "countryCode": "PL",
+      "city": "Warszawa",
+      "venue": "Stadion Legii",
+      "timeZone": "Europe/Warsaw",
+      "category": "exhibition",
+      "officialUrl": "https://www.ebilet.pl/biznes/wystawa/swiatowa-wystawa-roslin?city=Warszawa",
+      "evidence": [
+        "World Flower Show",
+        "26-28.02.2027 Warszawa",
+        "Organizator:"
+      ],
+      "evidenceRegion": {
+        "start": "World Flower Show - Światowa Wystawa Roślin 26-28.02.2027 Warszawa",
+        "end": "Link skopiowany"
+      },
+      "manualVerifiedAt": "2026-12-02T17:42:32Z",
+      "pageEvidence": [
+        "Warszawa, Stadion Legii",
+        "Światowa Wystawa Orchidei, Bonsai i Sukulentów"
+      ],
+      "reviewedContentFingerprint": "3c50a5e0385a335b2f2f023cdd1b1a8c49f0ad69cb9889c5f8e5d178b4b75889"
     }
   ]
 }
