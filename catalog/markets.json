@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-13",
+  "scope": "Initial explicit 26-market scope for all ten UI languages across six inhabited continents; countries can be added through this registry. No claim of complete global event coverage.",
+  "uiLanguages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl",
+    "ja",
+    "zh-Hans"
+  ],
+  "isoAlpha2": [
+    "AD",
+    "AE",
+    "AF",
+    "AG",
+    "AI",
+    "AL",
+    "AM",
+    "AO",
+    "AQ",
+    "AR",
+    "AS",
+    "AT",
+    "AU",
+    "AW",
+    "AX",
+    "AZ",
+    "BA",
+    "BB",
+    "BD",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BJ",
+    "BL",
+    "BM",
+    "BN",
+    "BO",
+    "BQ",
+    "BR",
+    "BS",
+    "BT",
+    "BV",
+    "BW",
+    "BY",
+    "BZ",
+    "CA",
+    "CC",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CK",
+    "CL",
+    "CM",
+    "CN",
+    "CO",
+    "CR",
+    "CU",
+    "CV",
+    "CW",
+    "CX",
+    "CY",
+    "CZ",
+    "DE",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EC",
+    "EE",
+    "EG",
+    "EH",
+    "ER",
+    "ES",
+    "ET",
+    "FI",
+    "FJ",
+    "FK",
+    "FM",
+    "FO",
+    "FR",
+    "GA",
+    "GB",
+    "GD",
+    "GE",
+    "GF",
+    "GG",
+    "GH",
+    "GI",
+    "GL",
+    "GM",
+    "GN",
+    "GP",
+    "GQ",
+    "GR",
+    "GS",
+    "GT",
+    "GU",
+    "GW",
+    "GY",
+    "HK",
+    "HM",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "ID",
+    "IE",
+    "IL",
+    "IM",
+    "IN",
+    "IO",
+    "IQ",
+    "IR",
+    "IS",
+    "IT",
+    "JE",
+    "JM",
+    "JO",
+    "JP",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "KY",
+    "KZ",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "MD",
+    "ME",
+    "MF",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MP",
+    "MQ",
+    "MR",
+    "MS",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NC",
+    "NE",
+    "NF",
+    "NG",
+    "NI",
+    "NL",
+    "NO",
+    "NP",
+    "NR",
+    "NU",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PF",
+    "PG",
+    "PH",
+    "PK",
+    "PL",
+    "PM",
+    "PN",
+    "PR",
+    "PS",
+    "PT",
+    "PW",
+    "PY",
+    "QA",
+    "RE",
+    "RO",
+    "RS",
+    "RU",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SD",
+    "SE",
+    "SG",
+    "SH",
+    "SI",
+    "SJ",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SX",
+    "SY",
+    "SZ",
+    "TC",
+    "TD",
+    "TF",
+    "TG",
+    "TH",
+    "TJ",
+    "TK",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TR",
+    "TT",
+    "TV",
+    "TW",
+    "TZ",
+    "UA",
+    "UG",
+    "UM",
+    "US",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VE",
+    "VG",
+    "VI",
+    "VN",
+    "VU",
+    "WF",
+    "WS",
+    "YE",
+    "YT",
+    "ZA",
+    "ZM",
+    "ZW"
+  ],
+  "markets": [
+    {
+      "countryCode": "DE",
+      "name": "Germany",
+      "continent": "Europe",
+      "uiLanguages": [
+        "de"
+      ]
+    },
+    {
+      "countryCode": "AT",
+      "name": "Austria",
+      "continent": "Europe",
+      "uiLanguages": [
+        "de"
+      ]
+    },
+    {
+      "countryCode": "CH",
+      "name": "Switzerland",
+      "continent": "Europe",
+      "uiLanguages": [
+        "de",
+        "fr",
+        "it"
+      ]
+    },
+    {
+      "countryCode": "GB",
+      "name": "United Kingdom",
+      "continent": "Europe",
+      "uiLanguages": [
+        "en"
+      ]
+    },
+    {
+      "countryCode": "IE",
+      "name": "Ireland",
+      "continent": "Europe",
+      "uiLanguages": [
+        "en"
+      ]
+    },
+    {
+      "countryCode": "US",
+      "name": "United States",
+      "continent": "North America",
+      "uiLanguages": [
+        "en",
+        "es"
+      ]
+    },
+    {
+      "countryCode": "CA",
+      "name": "Canada",
+      "continent": "North America",
+      "uiLanguages": [
+        "en",
+        "fr"
+      ]
+    },
+    {
+      "countryCode": "AU",
+      "name": "Australia",
+      "continent": "Oceania",
+      "uiLanguages": [
+        "en"
+      ]
+    },
+    {
+      "countryCode": "NZ",
+      "name": "New Zealand",
+      "continent": "Oceania",
+      "uiLanguages": [
+        "en"
+      ]
+    },
+    {
+      "countryCode": "ZA",
+      "name": "South Africa",
+      "continent": "Africa",
+      "uiLanguages": [
+        "en"
+      ]
+    },
+    {
+      "countryCode": "IN",
+      "name": "India",
+      "continent": "Asia",
+      "uiLanguages": [
+        "en"
+      ]
+    },
+    {
+      "countryCode": "ES",
+      "name": "Spain",
+      "continent": "Europe",
+      "uiLanguages": [
+        "es"
+      ]
+    },
+    {
+      "countryCode": "MX",
+      "name": "Mexico",
+      "continent": "North America",
+      "uiLanguages": [
+        "es"
+      ]
+    },
+    {
+      "countryCode": "AR",
+      "name": "Argentina",
+      "continent": "South America",
+      "uiLanguages": [
+        "es"
+      ]
+    },
+    {
+      "countryCode": "CL",
+      "name": "Chile",
+      "continent": "South America",
+      "uiLanguages": [
+        "es"
+      ]
+    },
+    {
+      "countryCode": "CO",
+      "name": "Colombia",
+      "continent": "South America",
+      "uiLanguages": [
+        "es"
+      ]
+    },
+    {
+      "countryCode": "PT",
+      "name": "Portugal",
+      "continent": "Europe",
+      "uiLanguages": [
+        "pt"
+      ]
+    },
+    {
+      "countryCode": "BR",
+      "name": "Brazil",
+      "continent": "South America",
+      "uiLanguages": [
+        "pt"
+      ]
+    },
+    {
+      "countryCode": "FR",
+      "name": "France",
+      "continent": "Europe",
+      "uiLanguages": [
+        "fr"
+      ]
+    },
+    {
+      "countryCode": "BE",
+      "name": "Belgium",
+      "continent": "Europe",
+      "uiLanguages": [
+        "nl",
+        "fr",
+        "de"
+      ]
+    },
+    {
+      "countryCode": "IT",
+      "name": "Italy",
+      "continent": "Europe",
+      "uiLanguages": [
+        "it"
+      ]
+    },
+    {
+      "countryCode": "NL",
+      "name": "Netherlands",
+      "continent": "Europe",
+      "uiLanguages": [
+        "nl"
+      ]
+    },
+    {
+      "countryCode": "PL",
+      "name": "Poland",
+      "continent": "Europe",
+      "uiLanguages": [
+        "pl"
+      ]
+    },
+    {
+      "countryCode": "JP",
+      "name": "Japan",
+      "continent": "Asia",
+      "uiLanguages": [
+        "ja"
+      ]
+    },
+    {
+      "countryCode": "CN",
+      "name": "China",
+      "continent": "Asia",
+      "uiLanguages": [
+        "zh-Hans"
+      ]
+    },
+    {
+      "countryCode": "SG",
+      "name": "Singapore",
+      "continent": "Asia",
+      "uiLanguages": [
+        "en",
+        "zh-Hans"
+      ]
+    }
+  ]
+}

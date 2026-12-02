@@ -1,0 +1,949 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-13",
+  "sources": [
+    {
+      "id": "bonsai-art",
+      "organization": "BONSAI Art",
+      "countryCodes": [
+        "DE"
+      ],
+      "url": "https://www.bonsai-art.com/wp-json/tribe/events/v1/events?ends_after=2026-11-12&per_page=50&page=1",
+      "allowedHosts": [
+        "www.bonsai-art.com"
+      ],
+      "enabled": true,
+      "priority": 50,
+      "authority": "editorial",
+      "adapter": "tribe",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.026770+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsai-art.com/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:07.071808+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "aba",
+      "organization": "Austrian Bonsai Association",
+      "countryCodes": [
+        "AT"
+      ],
+      "url": "https://www.austrianbonsaiassociation.at/index.php/temine",
+      "allowedHosts": [
+        "www.austrianbonsaiassociation.at"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.austrianbonsaiassociation.at/index.php/impressum"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.028771+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.austrianbonsaiassociation.at/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:05.508492+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "long-valley",
+      "organization": "Bonsai Long Valley",
+      "countryCodes": [
+        "CH"
+      ],
+      "url": "https://www.bonsailongvalley.ch/bonsaiboerse",
+      "allowedHosts": [
+        "www.bonsailongvalley.ch"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.bonsailongvalley.ch/datenschutz"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.029768+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsailongvalley.ch/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:05.510496+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "ukba",
+      "organization": "UK Bonsai Association",
+      "countryCodes": [
+        "GB"
+      ],
+      "url": "https://www.ukbonsaiassoc.org/event-calendar.html",
+      "allowedHosts": [
+        "www.ukbonsaiassoc.org"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.ukbonsaiassoc.org/cookies-privacy.html"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.030768+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.ukbonsaiassoc.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:05.897802+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "irish-iba",
+      "organization": "Irish Bonsai Association",
+      "countryCodes": [
+        "IE"
+      ],
+      "url": "https://www.irishbonsaiassociation.ie/",
+      "allowedHosts": [
+        "www.irishbonsaiassociation.ie"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.515492+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.irishbonsaiassociation.ie/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:05.895804+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "pacific-expo",
+      "organization": "Pacific Bonsai Expo",
+      "countryCodes": [
+        "US"
+      ],
+      "url": "https://pacificbonsaiexpo.org/pages/venue",
+      "allowedHosts": [
+        "pacificbonsaiexpo.org"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://pacificbonsaiexpo.org/policies/privacy-policy",
+          "https://pacificbonsaiexpo.org/policies/terms-of-service"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.561490+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://pacificbonsaiexpo.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:06.131589+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "toronto",
+      "organization": "Toronto Bonsai Society",
+      "countryCodes": [
+        "CA"
+      ],
+      "url": "https://torontobonsai.org/schedule/",
+      "allowedHosts": [
+        "torontobonsai.org"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.905801+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://torontobonsai.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:08.912706+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "illawarra",
+      "organization": "Illawarra Bonsai Society",
+      "countryCodes": [
+        "AU"
+      ],
+      "url": "https://www.illawarrabonsaisociety.org/2027-aabc-national-bonsai-convention",
+      "allowedHosts": [
+        "www.illawarrabonsaisociety.org"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.illawarrabonsaisociety.org/privacy-policy"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:05.970801+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.illawarrabonsaisociety.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:06.930343+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "nzba",
+      "organization": "New Zealand Bonsai Association",
+      "countryCodes": [
+        "NZ",
+        "AU"
+      ],
+      "url": "https://www.bonsainz.com/events",
+      "allowedHosts": [
+        "www.bonsainz.com"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:06.150587+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsainz.com/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:06.557071+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "nzba-ics",
+      "organization": "New Zealand Bonsai Association",
+      "countryCodes": [
+        "NZ"
+      ],
+      "url": "https://www.bonsainz.com/events/living-legacy-bonsai-exhibition?format=ical",
+      "allowedHosts": [
+        "www.bonsainz.com"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "ics",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:06.574064+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsainz.com/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:06.788198+00:00",
+        "status": "fetched"
+      },
+      "timeZone": "Pacific/Auckland",
+      "city": "Dunedin",
+      "venue": "Otago Museum, H D Skinner Annex, Dunedin",
+      "officialUrl": "https://www.bonsainz.com/events/living-legacy-bonsai-exhibition",
+      "eventId": "nzba:living-legacy-2026"
+    },
+    {
+      "id": "za-workshop",
+      "organization": "Bonsai Tree (Pty) Ltd.",
+      "countryCodes": [
+        "ZA"
+      ],
+      "url": "https://www.bonsaitree.co.za/products/pine-decandling-and-needle-plucking-class-saturday-28th-november-2026-cape-town",
+      "allowedHosts": [
+        "www.bonsaitree.co.za"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://judge.me/terms",
+          "https://judge.me/privacy",
+          "https://www.bonsaitree.co.za/policies/terms-of-service",
+          "https://www.bonsaitree.co.za/policies/privacy-policy"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:06.788198+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsaitree.co.za/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:08.658405+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "ube",
+      "organization": "Unión del Bonsái Español",
+      "countryCodes": [
+        "ES"
+      ],
+      "url": "https://web.ubebonsai.es/formulario-de-inscripcion/",
+      "allowedHosts": [
+        "web.ubebonsai.es"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://web.ubebonsai.es/aviso-legal/"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:06.967342+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://web.ubebonsai.es/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:09.000826+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "felab",
+      "organization": "Federación Latinoamericana y Caribeña de Bonsái",
+      "countryCodes": [
+        "MX",
+        "AR",
+        "CL",
+        "CO",
+        "BR"
+      ],
+      "url": "https://felab.net/",
+      "allowedHosts": [
+        "felab.net"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:07.072807+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://felab.net/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:07.265234+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "porto",
+      "organization": "Bonsai Clube do Porto",
+      "countryCodes": [
+        "PT"
+      ],
+      "url": "https://www.bonsaiclubedoporto.pt/post/congresso-portugues-de-bonsai-2026",
+      "allowedHosts": [
+        "www.bonsaiclubedoporto.pt"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:07.270234+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsaiclubedoporto.pt/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:10.516801+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "ffb",
+      "organization": "Fédération Française de Bonsaï",
+      "countryCodes": [
+        "FR"
+      ],
+      "url": "https://ffbonsai.com/evenements-de-la-federation-de-bonsai/",
+      "allowedHosts": [
+        "ffbonsai.com"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://ffbonsai.com/evenements-de-la-federation-de-bonsai/#privacy_overview"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:08.685403+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://ffbonsai.com/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:11.777470+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "trophy-venue",
+      "organization": "Limburghal",
+      "countryCodes": [
+        "BE"
+      ],
+      "url": "https://www.limburghal.be/agenda/the-trophy-2027-by-bonsai-association-belgium/",
+      "allowedHosts": [
+        "www.limburghal.be"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.limburghal.be/wp-content/uploads/2019/04/WEB_PRIVACY_DISCLAIMER_LH_DEF.pdf"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:08.917699+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.limburghal.be/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:10.766607+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "trophy-organizer",
+      "organization": "Bonsai Association Belgium",
+      "countryCodes": [
+        "BE"
+      ],
+      "url": "https://bonsaiassociation.be/trophy/",
+      "allowedHosts": [
+        "bonsaiassociation.be"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:09.008822+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://bonsaiassociation.be/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:10.480805+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "ubi",
+      "organization": "Unione Bonsaisti Italiani",
+      "countryCodes": [
+        "IT"
+      ],
+      "url": "https://www.ubibonsai.it/",
+      "allowedHosts": [
+        "www.ubibonsai.it"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.ubibonsai.it/diventare-socio/privacy.html"
+        ],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:10.495798+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.ubibonsai.it/robots.txt",
+          "httpStatus": 404
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:15.541952+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "overijssel",
+      "organization": "Bonsai Vereniging Overijssel",
+      "countryCodes": [
+        "NL"
+      ],
+      "url": "https://www.bonsai-overijssel.nl/Agenda/",
+      "allowedHosts": [
+        "www.bonsai-overijssel.nl"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:10.517800+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.bonsai-overijssel.nl/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:11.308189+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "polish-association",
+      "organization": "Polska Asocjacja Bonsai",
+      "countryCodes": [
+        "PL"
+      ],
+      "url": "https://bonsaiklub.pl/",
+      "allowedHosts": [
+        "bonsaiklub.pl"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:10.773672+00:00",
+        "httpStatus": null,
+        "robots": {
+          "url": "https://bonsaiklub.pl/robots.txt",
+          "error": "URLError"
+        },
+        "lastSuccessfulFetchAt": null,
+        "status": "fetch_error"
+      }
+    },
+    {
+      "id": "taikanten",
+      "organization": "BONSAI JAPAN / 日本盆栽大観展",
+      "countryCodes": [
+        "JP"
+      ],
+      "url": "https://bonsaijapan.jp/",
+      "allowedHosts": [
+        "bonsaijapan.jp"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:10.946148+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://bonsaijapan.jp/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:14.074442+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "kokufu",
+      "organization": "日本盆栽協会",
+      "countryCodes": [
+        "JP"
+      ],
+      "url": "https://bonsai-kyokai.or.jp/event.html",
+      "allowedHosts": [
+        "bonsai-kyokai.or.jp"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:11.311190+00:00",
+        "httpStatus": null,
+        "robots": {
+          "url": "https://bonsai-kyokai.or.jp/robots.txt",
+          "error": "URLError"
+        },
+        "lastSuccessfulFetchAt": null,
+        "status": "fetch_error"
+      }
+    },
+    {
+      "id": "singapore",
+      "organization": "Singapore Penjing & Stone Appreciation Society",
+      "countryCodes": [
+        "SG"
+      ],
+      "url": "https://www.singpenjingsg.org/news-and-updates",
+      "allowedHosts": [
+        "www.singpenjingsg.org"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:11.789465+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.singpenjingsg.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:12.645870+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "wbff-china",
+      "organization": "WBFF China Region",
+      "countryCodes": [
+        "CN"
+      ],
+      "url": "https://www.wbffbonsai.org/wbffchina",
+      "allowedHosts": [
+        "www.wbffbonsai.org"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:12.654869+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.wbffbonsai.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:13.236610+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "wbff-india",
+      "organization": "WBFF / South Asia Bonsai Federation",
+      "countryCodes": [
+        "IN"
+      ],
+      "url": "https://www.wbffbonsai.org/wbffsouthasia",
+      "allowedHosts": [
+        "www.wbffbonsai.org"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:13.427924+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.wbffbonsai.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:13.763097+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "wbff-global",
+      "organization": "World Bonsai Friendship Federation",
+      "countryCodes": [
+        "BE",
+        "ES",
+        "JP",
+        "NL",
+        "BR",
+        "CN"
+      ],
+      "url": "https://www.wbffbonsai.org/wbffevents",
+      "allowedHosts": [
+        "www.wbffbonsai.org"
+      ],
+      "enabled": true,
+      "priority": 30,
+      "authority": "federation",
+      "adapter": "monitor",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal factual dates, original titles and links only; no descriptions, images or contact details republished. Robots checked on every live run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T18:42:13.846103+00:00",
+        "httpStatus": 200,
+        "robots": {
+          "url": "https://www.wbffbonsai.org/robots.txt",
+          "httpStatus": 200,
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T18:42:14.093442+00:00",
+        "status": "fetched"
+      }
+    },
+    {
+      "id": "steiermark-mondsee",
+      "organization": "Bonsaiclub Steiermark",
+      "countryCodes": [
+        "AT"
+      ],
+      "url": "https://bonsaiclub-steiermark.at/index.php/events/184-bonsai-mega-event-am-mondsee",
+      "allowedHosts": [
+        "bonsaiclub-steiermark.at"
+      ],
+      "enabled": true,
+      "priority": 20,
+      "authority": "federation",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [],
+        "handling": "Minimal public event facts and link only; robots checked."
+      }
+    },
+    {
+      "id": "nzba-hamilton-2027",
+      "organization": "New Zealand Bonsai Association",
+      "countryCodes": [
+        "NZ"
+      ],
+      "url": "https://www.bonsainz.com/events/hamilton-bonsai-exihibition-2027?format=ical",
+      "officialUrl": "https://www.bonsainz.com/events/hamilton-bonsai-exihibition-2027",
+      "allowedHosts": [
+        "www.bonsainz.com"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "ics",
+      "timeZone": "Pacific/Auckland",
+      "city": "Hamilton",
+      "venue": "Hamilton · venue not specified in the official calendar",
+      "eventId": "nzba:hamilton-2027",
+      "terms": {
+        "status": "public_ical_endpoint_no_general_reuse_license",
+        "policyUrls": [],
+        "handling": "Public iCalendar factual fields only."
+      }
+    },
+    {
+      "id": "nzba-hamilton-2028",
+      "organization": "New Zealand Bonsai Association",
+      "countryCodes": [
+        "NZ"
+      ],
+      "url": "https://www.bonsainz.com/events/hamilton-bonsai-exhibition-2028?format=ical",
+      "officialUrl": "https://www.bonsainz.com/events/hamilton-bonsai-exhibition-2028",
+      "allowedHosts": [
+        "www.bonsainz.com"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "ics",
+      "timeZone": "Pacific/Auckland",
+      "city": "Hamilton",
+      "venue": "Hamilton · venue not specified in the official calendar",
+      "eventId": "nzba:hamilton-2028",
+      "terms": {
+        "status": "public_ical_endpoint_no_general_reuse_license",
+        "policyUrls": [],
+        "handling": "Public iCalendar factual fields only."
+      }
+    },
+    {
+      "id": "saar-club",
+      "organization": "Bonsai Freunde Saar e.V.",
+      "countryCodes": [
+        "DE"
+      ],
+      "url": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "allowedHosts": [
+        "www.bonsaifreundesaar.de"
+      ],
+      "enabled": true,
+      "priority": 10,
+      "authority": "organizer",
+      "adapter": "curated-evidence",
+      "terms": {
+        "status": "reuse_permission_not_established",
+        "policyUrls": [
+          "https://www.bonsaifreundesaar.de/impressum"
+        ],
+        "handling": "Only minimal public event facts and source link; no contact details, fees, photographs or full programs republished. Robots checked every run."
+      },
+      "research": {
+        "checkedAt": "2026-11-13T19:30:32Z",
+        "httpStatus": 200,
+        "robots": {
+          "allowed": true
+        },
+        "lastSuccessfulFetchAt": "2026-11-13T19:29:09Z",
+        "status": "fetched"
+      }
+    }
+  ]
+}

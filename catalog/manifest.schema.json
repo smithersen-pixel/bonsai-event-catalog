@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public event manifest v1",
+  "type": "object",
+  "required": [
+    "kind",
+    "schemaVersion",
+    "minimumReaderVersion",
+    "releaseSequence",
+    "catalogVersion",
+    "publishedAt",
+    "catalog"
+  ],
+  "properties": {
+    "kind": {
+      "const": "bonsai-event-catalog-manifest"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "minimumReaderVersion": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2
+    },
+    "releaseSequence": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "catalogVersion": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120,
+      "pattern": "^[^<>\\u0000-\\u001f\\u007f]+$"
+    },
+    "publishedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "catalog": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256",
+        "bytes"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^releases/[A-Za-z0-9][A-Za-z0-9._-]*\\.json$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 8388608
+        }
+      }
+    }
+  }
+}

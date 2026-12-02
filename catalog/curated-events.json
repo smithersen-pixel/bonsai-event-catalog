@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "policy": "Manual factual verification timestamps are never renewed by HTTP success or matching anchors. Source edits require reviewed facts; absent anchors mark unconfirmed.",
+  "events": [
+    {
+      "id": "bab:trophy:2027",
+      "sourceId": "trophy-organizer",
+      "title": "The Trophy 2027",
+      "startsAt": "2027-02-20",
+      "endsAt": "2027-02-21",
+      "countryCode": "BE",
+      "city": "Genk",
+      "venue": "Limburghal, Jaarbeurslaan 6, 3600 Genk",
+      "timeZone": "Europe/Brussels",
+      "category": "exhibition",
+      "officialUrl": "https://bonsaiassociation.be/trophy/",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": true,
+      "aliases": [
+        "The Trophy",
+        "Noelanders Trophy",
+        "Trophy Show"
+      ],
+      "legacyIds": [],
+      "evidence": [
+        "Saturday - 20 February 2027",
+        "Sunday - 21 February 2027",
+        "Limburghal",
+        "Jaarbeurslaan 6"
+      ],
+      "latitude": 50.965,
+      "longitude": 5.50082,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 2797670,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "f424180f59b9f8b4beb043f421ef7218bd3d8261a5fe05fa01259e5bdcfbbb87"
+    },
+    {
+      "id": "longvalley:boerse:2027",
+      "sourceId": "long-valley",
+      "title": "Bonsai Börse Langenthal",
+      "startsAt": "2027-04-17",
+      "endsAt": "2027-04-18",
+      "countryCode": "CH",
+      "city": "Langenthal",
+      "venue": "Markthalle, Herzogstrasse 8, Langenthal",
+      "timeZone": "Europe/Zurich",
+      "category": "market",
+      "officialUrl": "https://www.bonsailongvalley.ch/bonsaiboerse",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "Bonsai Börse Langenthal",
+        "17. & 18.04.2027",
+        "Herzogstrasse"
+      ],
+      "latitude": 47.21526,
+      "longitude": 7.79607,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 2660034,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "9201694afb7aaf6a3ad5d267e8907c1cd45a6e732a20ff4119694927f9a0652d"
+    },
+    {
+      "id": "ukba:ayrshire-winter:2027",
+      "sourceId": "ukba",
+      "title": "Ayrshire Bonsai Club Winter Image Show",
+      "startsAt": "2027-01-10",
+      "endsAt": "2027-01-10",
+      "countryCode": "GB",
+      "city": "Ayr",
+      "venue": "Alloway Village Hall, 36a Alloway, Ayr",
+      "timeZone": "Europe/London",
+      "category": "exhibition",
+      "officialUrl": "https://www.ukbonsaiassoc.org/event-calendar.html",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "10Jan27 Sun (Confirmed)",
+        "Ayrshire Bonsai Club Winter Image Show",
+        "Alloway Village Hall"
+      ],
+      "startTime": "13:30",
+      "endTime": "17:00",
+      "latitude": 55.46273,
+      "longitude": -4.63393,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 2656708,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "9848c0cab593dd90ef1fb57b79cfd58aa8e27f7c27986466cdbe9d1cf9b4a438"
+    },
+    {
+      "id": "pbe:2027",
+      "sourceId": "pacific-expo",
+      "title": "Pacific Bonsai Expo 2027",
+      "startsAt": "2027-02-06",
+      "endsAt": "2027-02-07",
+      "countryCode": "US",
+      "city": "Pleasanton",
+      "venue": "Alameda County Fairgrounds, Pleasanton, California",
+      "timeZone": "America/Los_Angeles",
+      "category": "exhibition",
+      "officialUrl": "https://pacificbonsaiexpo.org/pages/venue",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": true,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "2027 Pacific Bonsai Expo",
+        "Saturday, February 6",
+        "Sunday, February 7",
+        "Alameda County Fairgrounds"
+      ],
+      "latitude": 37.66243,
+      "longitude": -121.87468,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 5383777,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "d5304c28721f38058c205d3dbb79e7fad2601e50db71e046427e1d0af2b45860"
+    },
+    {
+      "id": "aabc:39:2027",
+      "sourceId": "illawarra",
+      "title": "39th AABC National Bonsai Convention",
+      "startsAt": "2027-05-21",
+      "endsAt": "2027-05-24",
+      "countryCode": "AU",
+      "city": "Prestons",
+      "venue": "Liverpool Catholic Club, Prestons, New South Wales",
+      "timeZone": "Australia/Sydney",
+      "category": "convention",
+      "officialUrl": "https://www.illawarrabonsaisociety.org/2027-aabc-national-bonsai-convention",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": true,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "2027 39th AABC National Bonsai Convention",
+        "21st - 24th May",
+        "Liverpool Catholic Club"
+      ],
+      "latitude": -33.94185,
+      "longitude": 150.8717,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 8347914,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "e31f7af7173f44085803d7a88abbeefdf95e421bd32c16943adec1cbdb4b1e4a"
+    },
+    {
+      "id": "bonsaitree:pine:2026-11-28",
+      "sourceId": "za-workshop",
+      "title": "Pine Decandling and Needle Plucking Class",
+      "startsAt": "2026-11-28",
+      "endsAt": "2026-11-28",
+      "countryCode": "ZA",
+      "city": "Cape Town",
+      "venue": "Bonsai Tree, 5 Derrick Drive, Somerset West Business Park",
+      "timeZone": "Africa/Johannesburg",
+      "category": "workshop",
+      "officialUrl": "https://www.bonsaitree.co.za/products/pine-decandling-and-needle-plucking-class-saturday-28th-november-2026-cape-town",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "Saturday 28th November 2026",
+        "Cape Town",
+        "Derrick"
+      ],
+      "startTime": "13:30",
+      "endTime": "16:30",
+      "reviewedContentFingerprint": "d7e5048e64e6f4827d2a50bfd0ef56ef2cc75941c406a0227ee7411a804eac7c"
+    },
+    {
+      "id": "ube:convention:2027",
+      "sourceId": "ube",
+      "title": "Convención UBE 2027",
+      "startsAt": "2027-01-29",
+      "endsAt": "2027-01-31",
+      "countryCode": "ES",
+      "city": "Aranjuez",
+      "venue": "Centro Cultural Isabel de Farnesio, Aranjuez",
+      "timeZone": "Europe/Madrid",
+      "category": "convention",
+      "officialUrl": "https://web.ubebonsai.es/formulario-de-inscripcion/",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": true,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "29, 30 y 31 de enero de 2027",
+        "Aranjuez",
+        "Centro Cultural Isabel de Farnesio"
+      ],
+      "latitude": 40.03108,
+      "longitude": -3.60246,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 3129857,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "07185b3bd797252184ca63a09f5c4f470edafed7f0173774112b7ba9fa56e440"
+    },
+    {
+      "id": "porto:congresso:2026",
+      "sourceId": "porto",
+      "title": "Congresso Português de Bonsai 2026",
+      "startsAt": "2026-11-21",
+      "endsAt": "2026-11-22",
+      "countryCode": "PT",
+      "city": "Águeda",
+      "venue": "Centro de Artes de Águeda",
+      "timeZone": "Europe/Lisbon",
+      "category": "convention",
+      "officialUrl": "https://www.bonsaiclubedoporto.pt/post/congresso-portugues-de-bonsai-2026",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "21 e 22 de Novembro 2026",
+        "Congresso Português de Bonsai",
+        "Centro de Artes de Águeda"
+      ],
+      "latitude": 40.5772,
+      "longitude": -8.44442,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 2743292,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "011c03f51c98b91bb9caa8af4fc715cc04665d656f5cf3b692219a570c93be02"
+    },
+    {
+      "id": "ffb:congres:38:2027",
+      "sourceId": "ffb",
+      "title": "38ème Congrès National Fédération Française de Bonsaï",
+      "startsAt": "2027-10-16",
+      "endsAt": "2027-10-17",
+      "countryCode": "FR",
+      "city": "Bagnoles-de-l'Orne",
+      "venue": "Bagnoles-de-l'Orne · venue details pending",
+      "timeZone": "Europe/Paris",
+      "category": "convention",
+      "officialUrl": "https://ffbonsai.com/evenements-de-la-federation-de-bonsai/",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "38ème Congrès National",
+        "Bagnoles de l’Orne",
+        "16-17 Oct 2027"
+      ],
+      "latitude": 48.5572,
+      "longitude": -0.41383,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 3035404,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "4e0371ac61198e5f193350ea72aa88fe37467b1c05fcdc79b4db7d2def7cab1b"
+    },
+    {
+      "id": "bvmnl:show:2027",
+      "sourceId": "overijssel",
+      "title": "Bonsai Show 2027",
+      "startsAt": "2027-04-17",
+      "endsAt": "2027-04-17",
+      "countryCode": "NL",
+      "city": "Leersum",
+      "venue": "De Binder, Hoflaan 29, 3956 ED Leersum",
+      "timeZone": "Europe/Amsterdam",
+      "category": "exhibition",
+      "officialUrl": "https://www.bonsai-overijssel.nl/Agenda/",
+      "manualVerifiedAt": "2026-11-13T19:34:22Z",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "Zaterdag 17 april Bonsai Show 2027",
+        "Bonsaivereniging Midden-Nederland",
+        "De Binder"
+      ],
+      "latitude": 52.01167,
+      "longitude": 5.42778,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 2751801,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "7598ba4452a0dcf43ecbfe515c139736a19371b9e03669710a8cebc90452ffdd",
+      "evidenceRegion": {
+        "start": "EVENEMENTEN 2027:",
+        "end": "Toekomstige evenementen:"
+      }
+    },
+    {
+      "id": "taikanten:46:2026",
+      "sourceId": "taikanten",
+      "title": "第46回日本盆栽大観展",
+      "startsAt": "2026-11-20",
+      "endsAt": "2026-11-23",
+      "countryCode": "JP",
+      "city": "Kyoto",
+      "venue": "京都市勧業館みやこめっせ (Miyako Messe), Kyoto",
+      "timeZone": "Asia/Tokyo",
+      "category": "exhibition",
+      "officialUrl": "https://bonsaijapan.jp/",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": true,
+      "aliases": [
+        "Taikanten",
+        "BONSAI JAPAN"
+      ],
+      "legacyIds": [],
+      "evidence": [
+        "第46回日本盆栽大観展",
+        "2026年11月20日(金) ～ 23日(月・祝)",
+        "京都市勧業館みやこめっせ"
+      ],
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "latitude": 35.02107,
+      "longitude": 135.75385,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 1857910,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "18b65eec400d201b622ecb8af442627640ec60e5a0e7395df5fdacf4272d7ebf"
+    },
+    {
+      "id": "spsas:yearend:2026",
+      "sourceId": "singapore",
+      "title": "年尾聚会庆祝 / Year End gathering celebration",
+      "startsAt": "2026-12-27",
+      "endsAt": "2026-12-27",
+      "countryCode": "SG",
+      "city": "Singapore",
+      "venue": "Singapore Penjing & Stone Appreciation Society premises",
+      "timeZone": "Asia/Singapore",
+      "category": "club",
+      "officialUrl": "https://www.singpenjingsg.org/news-and-updates",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "Year 2026 Activities",
+        "27-12 Year End gathering celebration",
+        "Society’s premise, 2 pm"
+      ],
+      "startTime": "14:00",
+      "endTime": null,
+      "latitude": 1.28967,
+      "longitude": 103.85007,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 1880252,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "54b3ae58106a2aac2dd581178c4def4129370ce18dbc2cbe58218e7248c65d93"
+    },
+    {
+      "id": "tbs:meeting:2026-12-14",
+      "sourceId": "toronto",
+      "title": "Toronto Bonsai Society — General Meeting",
+      "startsAt": "2026-12-14",
+      "endsAt": "2026-12-14",
+      "countryCode": "CA",
+      "city": "Toronto",
+      "venue": "Toronto Botanical Garden, 777 Lawrence Ave E, Toronto",
+      "timeZone": "America/Toronto",
+      "category": "club",
+      "officialUrl": "https://torontobonsai.org/schedule/",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "December 14, 2026",
+        "General Meeting",
+        "Toronto Botanical Garden"
+      ],
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "latitude": 43.70643,
+      "longitude": -79.39864,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 6167865,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "1e88fccea865292011a040120cc9ceeee0d850c5c360eead3a7559ed540e549e"
+    },
+    {
+      "id": "tbs:meeting:2027-01-11",
+      "sourceId": "toronto",
+      "title": "Toronto Bonsai Society — General Meeting",
+      "startsAt": "2027-01-11",
+      "endsAt": "2027-01-11",
+      "countryCode": "CA",
+      "city": "Toronto",
+      "venue": "Toronto Botanical Garden, 777 Lawrence Ave E, Toronto",
+      "timeZone": "America/Toronto",
+      "category": "club",
+      "officialUrl": "https://torontobonsai.org/schedule/",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "January 11, 2027",
+        "General Meeting",
+        "Toronto Botanical Garden"
+      ],
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "latitude": 43.70643,
+      "longitude": -79.39864,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 6167865,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "1e88fccea865292011a040120cc9ceeee0d850c5c360eead3a7559ed540e549e"
+    },
+    {
+      "id": "tbs:meeting:2027-02-08",
+      "sourceId": "toronto",
+      "title": "Toronto Bonsai Society — General Meeting",
+      "startsAt": "2027-02-08",
+      "endsAt": "2027-02-08",
+      "countryCode": "CA",
+      "city": "Toronto",
+      "venue": "Toronto Botanical Garden, 777 Lawrence Ave E, Toronto",
+      "timeZone": "America/Toronto",
+      "category": "club",
+      "officialUrl": "https://torontobonsai.org/schedule/",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "February 8, 2027",
+        "General Meeting",
+        "Toronto Botanical Garden"
+      ],
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "latitude": 43.70643,
+      "longitude": -79.39864,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 6167865,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "1e88fccea865292011a040120cc9ceeee0d850c5c360eead3a7559ed540e549e"
+    },
+    {
+      "id": "tbs:meeting:2027-03-08",
+      "sourceId": "toronto",
+      "title": "Toronto Bonsai Society — General Meeting",
+      "startsAt": "2027-03-08",
+      "endsAt": "2027-03-08",
+      "countryCode": "CA",
+      "city": "Toronto",
+      "venue": "Toronto Botanical Garden, 777 Lawrence Ave E, Toronto",
+      "timeZone": "America/Toronto",
+      "category": "club",
+      "officialUrl": "https://torontobonsai.org/schedule/",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "March 8, 2027",
+        "General Meeting",
+        "Toronto Botanical Garden"
+      ],
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "latitude": 43.70643,
+      "longitude": -79.39864,
+      "coordinatePrecision": "city_centroid",
+      "coordinateSource": {
+        "provider": "GeoNames via Open-Meteo",
+        "geonamesId": 6167865,
+        "license": "CC BY 4.0"
+      },
+      "reviewedContentFingerprint": "1e88fccea865292011a040120cc9ceeee0d850c5c360eead3a7559ed540e549e"
+    },
+    {
+      "id": "aba:mega:2027",
+      "sourceId": "steiermark-mondsee",
+      "title": "Bonsai Mega Event am Mondsee",
+      "startsAt": "2027-03-13",
+      "endsAt": "2027-03-14",
+      "countryCode": "AT",
+      "city": "Mondsee",
+      "venue": "Schlossgalerie Mondsee, Schloßhof 5, 5310 Mondsee",
+      "timeZone": "Europe/Vienna",
+      "category": "convention",
+      "officialUrl": "https://bonsaiclub-steiermark.at/index.php/events/184-bonsai-mega-event-am-mondsee",
+      "manualVerifiedAt": "2026-11-13T19:06:58Z",
+      "internationalHighlight": false,
+      "aliases": [],
+      "legacyIds": [],
+      "evidence": [
+        "13. und 14. März 2027 in Mondsee",
+        "Schlossgalerie Mondsee",
+        "Schloßhof 5"
+      ],
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "reviewedContentFingerprint": "918a8f652e304a51275eead73ed09a463bb8a9c24821700b426b71b07ba6c5ea"
+    },
+    {
+      "id": "saar:2026-12-05",
+      "sourceId": "saar-club",
+      "title": "Arbeitstreffen Bonsai Freunde Saar",
+      "startsAt": "2026-12-05",
+      "endsAt": "2026-12-05",
+      "countryCode": "DE",
+      "city": "Saarwellingen",
+      "venue": "Kappelschule, Zum Rotwäldchen 1, Saarwellingen",
+      "timeZone": "Europe/Berlin",
+      "category": "club",
+      "officialUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "manualVerifiedAt": "2026-11-13T19:30:32Z",
+      "internationalHighlight": false,
+      "aliases": [
+        "Bonsai Freunde Saar"
+      ],
+      "legacyIds": [],
+      "startTime": "12:00",
+      "endTime": "16:00",
+      "evidence": [
+        "05.12.2026 / 04.12.2027",
+        "Kappelschule",
+        "Saarwellingen",
+        "Zum Rotwäldchen 1"
+      ],
+      "reviewedContentFingerprint": "061a212a2aab4e3224322778c83ad6b9462b77022ebe8503ec306b860cff253c",
+      "latitude": 49.3543,
+      "longitude": 6.8049,
+      "coordinatePrecision": "postal_locality",
+      "coordinateSource": {
+        "provider": "https://download.geonames.org/export/zip/DE.zip",
+        "license": "CC BY 4.0",
+        "postalCode": "66793"
+      }
+    },
+    {
+      "id": "saar:2027-03-20",
+      "sourceId": "saar-club",
+      "title": "Workshop mit Jörg Derlien (Thema frei)",
+      "startsAt": "2027-03-20",
+      "endsAt": "2027-03-20",
+      "countryCode": "DE",
+      "city": "Saarwellingen",
+      "venue": "Kappelschule, Zum Rotwäldchen 1, Saarwellingen",
+      "timeZone": "Europe/Berlin",
+      "category": "workshop",
+      "officialUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "manualVerifiedAt": "2026-11-13T19:30:32Z",
+      "internationalHighlight": false,
+      "aliases": [
+        "Bonsai Freunde Saar"
+      ],
+      "legacyIds": [],
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "evidence": [
+        "20.03.2027 Workshop mit Jörg Derlien",
+        "Kappelschule",
+        "Saarwellingen",
+        "Zum Rotwäldchen 1"
+      ],
+      "reviewedContentFingerprint": "061a212a2aab4e3224322778c83ad6b9462b77022ebe8503ec306b860cff253c",
+      "latitude": 49.3543,
+      "longitude": 6.8049,
+      "coordinatePrecision": "postal_locality",
+      "coordinateSource": {
+        "provider": "https://download.geonames.org/export/zip/DE.zip",
+        "license": "CC BY 4.0",
+        "postalCode": "66793"
+      }
+    },
+    {
+      "id": "saar:2027-06-12",
+      "sourceId": "saar-club",
+      "title": "Workshop mit Jörg Derlien (Thema frei)",
+      "startsAt": "2027-06-12",
+      "endsAt": "2027-06-12",
+      "countryCode": "DE",
+      "city": "Saarwellingen",
+      "venue": "Kappelschule, Zum Rotwäldchen 1, Saarwellingen",
+      "timeZone": "Europe/Berlin",
+      "category": "workshop",
+      "officialUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "manualVerifiedAt": "2026-11-13T19:30:32Z",
+      "internationalHighlight": false,
+      "aliases": [
+        "Bonsai Freunde Saar"
+      ],
+      "legacyIds": [],
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "evidence": [
+        "12.06.2027 Workshop mit Jörg Derlien",
+        "Kappelschule",
+        "Saarwellingen",
+        "Zum Rotwäldchen 1"
+      ],
+      "reviewedContentFingerprint": "061a212a2aab4e3224322778c83ad6b9462b77022ebe8503ec306b860cff253c",
+      "latitude": 49.3543,
+      "longitude": 6.8049,
+      "coordinatePrecision": "postal_locality",
+      "coordinateSource": {
+        "provider": "https://download.geonames.org/export/zip/DE.zip",
+        "license": "CC BY 4.0",
+        "postalCode": "66793"
+      }
+    },
+    {
+      "id": "saar:2027-09-25",
+      "sourceId": "saar-club",
+      "title": "Workshop mit Jörg Derlien (Thema frei)",
+      "startsAt": "2027-09-25",
+      "endsAt": "2027-09-25",
+      "countryCode": "DE",
+      "city": "Saarwellingen",
+      "venue": "Kappelschule, Zum Rotwäldchen 1, Saarwellingen",
+      "timeZone": "Europe/Berlin",
+      "category": "workshop",
+      "officialUrl": "https://www.bonsaifreundesaar.de/veranstaltungen",
+      "manualVerifiedAt": "2026-11-13T19:30:32Z",
+      "internationalHighlight": false,
+      "aliases": [
+        "Bonsai Freunde Saar"
+      ],
+      "legacyIds": [],
+      "startTime": "09:00",
+      "endTime": "16:00",
+      "evidence": [
+        "25.09.2027 Workshop mit Jörg Derlien",
+        "Kappelschule",
+        "Saarwellingen",
+        "Zum Rotwäldchen 1"
+      ],
+      "reviewedContentFingerprint": "061a212a2aab4e3224322778c83ad6b9462b77022ebe8503ec306b860cff253c",
+      "latitude": 49.3543,
+      "longitude": 6.8049,
+      "coordinatePrecision": "postal_locality",
+      "coordinateSource": {
+        "provider": "https://download.geonames.org/export/zip/DE.zip",
+        "license": "CC BY 4.0",
+        "postalCode": "66793"
+      }
+    }
+  ]
+}

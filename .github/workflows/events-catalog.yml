@@ -1,0 +1,100 @@
+name: Public event catalog
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 7 * * *'
+  push:
+    paths:
+      - 'catalog/**'
+      - 'scripts/events/**'
+      - '.github/workflows/events-catalog.yml'
+permissions:
+  contents: read
+concurrency:
+  group: public-event-catalog
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Test controlled adapters and publication gates
+        run: python -m unittest discover -s scripts/events -p test_pipeline.py -v
+      - name: Fetch, validate and prepare catalog
+        env:
+          PREVIOUS_FEED: ${{ vars.EVENTS_PREVIOUS_FEED }}
+        shell: bash
+        run: |
+          args=()
+          if [ -n "$PREVIOUS_FEED" ]; then args+=(--previous-feed "$PREVIOUS_FEED"); fi
+          python scripts/events/build_catalog.py --output _site/catalog --state catalog/last-good.json --report catalog/health-report.json "${args[@]}"
+      - name: Emit source-health warnings
+        run: |
+          python - <<'PY'
+          import json
+          report = json.load(open('catalog/health-report.json', encoding='utf-8'))
+          for alert in report['alerts']:
+              print('::warning title=Event source health::' + alert['sourceId'] + ': ' + alert['status'])
+          PY
+      - name: Keep diagnostic and last-good artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: event-catalog-${{ github.run_id }}
+          path: |
+            catalog/health-report.json
+            catalog/last-good.json
+            _site/catalog
+          retention-days: 90
+      - name: Prepare Pages (requires explicit repository setup)
+        if: vars.EVENTS_PUBLISH_ENABLED == 'true'
+        uses: actions/configure-pages@v5
+      - name: Upload static publication
+        if: vars.EVENTS_PUBLISH_ENABLED == 'true'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  source-health-notification:
+    # Deliberately separate: health failures notify through the failed workflow
+    # without blocking deployment of an otherwise valid last-good catalog.
+    if: always()
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read this run's source-health artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: event-catalog-${{ github.run_id }}
+          path: event-health
+      - name: Fail health signal for technical source failures
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          reports = list(Path('event-health').rglob('health-report.json'))
+          if len(reports) != 1:
+              raise SystemExit('Expected one source-health report from this run')
+          report = json.loads(reports[0].read_text(encoding='utf-8'))
+          failures = [source for source in report['sources']
+                      if source['status'] in ('error', 'quarantine', 'quarantined')]
+          for source in failures:
+              print('Technical source failure: ' + source['id'] + ': ' + source['status'])
+          print('Technical source failures: ' + str(len(failures)))
+          raise SystemExit(1 if failures else 0)
+          PY
+  deploy:
+    if: vars.EVENTS_PUBLISH_ENABLED == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
