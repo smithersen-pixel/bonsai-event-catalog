@@ -1,8 +1,18 @@
 {
   "sourceRevision": "c2f5079c2ef808fae090de113ff7c8da52486fff",
-  "updatedAt": "2026-12-02T17:43:04Z",
-  "catalogVersion": "2026-12-02.1796233461",
+  "updatedAt": "2026-12-04T08:20:10Z",
+  "catalogVersion": "2026-12-04.1796372488",
   "alerts": [
+    {
+      "sourceId": "bonsai-art",
+      "status": "error",
+      "errors": [
+        {
+          "code": "URLError",
+          "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1010)>"
+        }
+      ]
+    },
     {
       "sourceId": "aba",
       "status": "gap",
@@ -12,6 +22,16 @@
       "sourceId": "irish-iba",
       "status": "gap",
       "errors": []
+    },
+    {
+      "sourceId": "pacific-expo",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "pbe:2027",
+          "code": "evidence_changed"
+        }
+      ]
     },
     {
       "sourceId": "nzba",
@@ -106,9 +126,9 @@
         "bonsai-art",
         "saar-club"
       ],
-      "reachableSources": 2,
-      "functionalImportSources": 2,
-      "confirmedFutureCount": 6,
+      "reachableSources": 1,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 4,
       "firstFutureDate": "2026-12-05",
       "gap": null
     },
@@ -191,10 +211,10 @@
         "pacific-expo"
       ],
       "reachableSources": 1,
-      "functionalImportSources": 1,
-      "confirmedFutureCount": 1,
-      "firstFutureDate": "2027-02-06",
-      "gap": null
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
     },
     {
       "countryCode": "CA",
