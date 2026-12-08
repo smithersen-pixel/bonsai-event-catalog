@@ -1,18 +1,8 @@
 {
   "sourceRevision": "c2f5079c2ef808fae090de113ff7c8da52486fff",
-  "updatedAt": "2026-12-07T08:20:11Z",
-  "catalogVersion": "2026-12-07.1796631691",
+  "updatedAt": "2026-12-08T08:20:11Z",
+  "catalogVersion": "2026-12-08.1796718086",
   "alerts": [
-    {
-      "sourceId": "bonsai-art",
-      "status": "error",
-      "errors": [
-        {
-          "code": "URLError",
-          "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1010)>"
-        }
-      ]
-    },
     {
       "sourceId": "aba",
       "status": "gap",
@@ -126,9 +116,9 @@
         "bonsai-art",
         "saar-club"
       ],
-      "reachableSources": 1,
-      "functionalImportSources": 1,
-      "confirmedFutureCount": 3,
+      "reachableSources": 2,
+      "functionalImportSources": 2,
+      "confirmedFutureCount": 4,
       "firstFutureDate": "2027-03-20",
       "gap": null
     },
