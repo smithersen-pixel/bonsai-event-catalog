@@ -1,7 +1,7 @@
 {
   "sourceRevision": "c2f5079c2ef808fae090de113ff7c8da52486fff",
-  "updatedAt": "2026-12-09T08:20:10Z",
-  "catalogVersion": "2026-12-09.1796804503",
+  "updatedAt": "2026-12-10T08:20:11Z",
+  "catalogVersion": "2026-12-10.1796890883",
   "alerts": [
     {
       "sourceId": "bonsai-art",
@@ -109,6 +109,16 @@
       "errors": []
     },
     {
+      "sourceId": "saar-club",
+      "status": "error",
+      "errors": [
+        {
+          "code": "URLError",
+          "message": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010)>"
+        }
+      ]
+    },
+    {
       "sourceId": "powsin",
       "status": "gap",
       "errors": []
@@ -126,11 +136,11 @@
         "bonsai-art",
         "saar-club"
       ],
-      "reachableSources": 1,
-      "functionalImportSources": 1,
-      "confirmedFutureCount": 3,
-      "firstFutureDate": "2027-03-20",
-      "gap": null
+      "reachableSources": 0,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
     },
     {
       "countryCode": "AT",
