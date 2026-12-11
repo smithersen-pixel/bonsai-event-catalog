@@ -1,18 +1,8 @@
 {
   "sourceRevision": "c2f5079c2ef808fae090de113ff7c8da52486fff",
-  "updatedAt": "2026-12-10T08:20:11Z",
-  "catalogVersion": "2026-12-10.1796890883",
+  "updatedAt": "2026-12-11T08:20:11Z",
+  "catalogVersion": "2026-12-11.1796977287",
   "alerts": [
-    {
-      "sourceId": "bonsai-art",
-      "status": "error",
-      "errors": [
-        {
-          "code": "URLError",
-          "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1010)>"
-        }
-      ]
-    },
     {
       "sourceId": "aba",
       "status": "gap",
@@ -109,19 +99,19 @@
       "errors": []
     },
     {
-      "sourceId": "saar-club",
-      "status": "error",
-      "errors": [
-        {
-          "code": "URLError",
-          "message": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1010)>"
-        }
-      ]
-    },
-    {
       "sourceId": "powsin",
       "status": "gap",
       "errors": []
+    },
+    {
+      "sourceId": "beautiran",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "beautiran:2027-02-06",
+          "code": "evidence_changed"
+        }
+      ]
     }
   ],
   "countryCoverage": [
@@ -136,11 +126,11 @@
         "bonsai-art",
         "saar-club"
       ],
-      "reachableSources": 0,
-      "functionalImportSources": 0,
-      "confirmedFutureCount": 0,
-      "firstFutureDate": null,
-      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
+      "reachableSources": 2,
+      "functionalImportSources": 2,
+      "confirmedFutureCount": 5,
+      "firstFutureDate": "2027-03-20",
+      "gap": null
     },
     {
       "countryCode": "AT",
@@ -438,9 +428,9 @@
         "beautiran"
       ],
       "reachableSources": 2,
-      "functionalImportSources": 2,
-      "confirmedFutureCount": 2,
-      "firstFutureDate": "2027-02-06",
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-10-16",
       "gap": null
     },
     {
