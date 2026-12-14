@@ -1,7 +1,7 @@
 {
   "sourceRevision": "c2f5079c2ef808fae090de113ff7c8da52486fff",
-  "updatedAt": "2026-12-13T08:20:10Z",
-  "catalogVersion": "2026-12-13.1797150091",
+  "updatedAt": "2026-12-14T08:20:10Z",
+  "catalogVersion": "2026-12-14.1797236490",
   "alerts": [
     {
       "sourceId": "aba",
@@ -35,6 +35,16 @@
         {
           "eventId": "bonsaitree:pine:2026-11-28",
           "code": "evidence_changed"
+        }
+      ]
+    },
+    {
+      "sourceId": "ube",
+      "status": "error",
+      "errors": [
+        {
+          "code": "HTTPError",
+          "message": "HTTP Error 404: Not Found"
         }
       ]
     },
@@ -312,11 +322,11 @@
         "ube",
         "wbff-global"
       ],
-      "reachableSources": 2,
-      "functionalImportSources": 1,
-      "confirmedFutureCount": 1,
-      "firstFutureDate": "2027-01-29",
-      "gap": null
+      "reachableSources": 1,
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
     },
     {
       "countryCode": "MX",
@@ -394,10 +404,10 @@
         "serralves"
       ],
       "reachableSources": 2,
-      "functionalImportSources": 1,
-      "confirmedFutureCount": 1,
-      "firstFutureDate": "2026-12-13",
-      "gap": null
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
     },
     {
       "countryCode": "BR",
