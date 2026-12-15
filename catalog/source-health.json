@@ -1,8 +1,18 @@
 {
   "sourceRevision": "c2f5079c2ef808fae090de113ff7c8da52486fff",
-  "updatedAt": "2026-12-14T08:20:10Z",
-  "catalogVersion": "2026-12-14.1797236490",
+  "updatedAt": "2026-12-15T08:20:11Z",
+  "catalogVersion": "2026-12-15.1797322888",
   "alerts": [
+    {
+      "sourceId": "bonsai-art",
+      "status": "error",
+      "errors": [
+        {
+          "code": "URLError",
+          "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1010)>"
+        }
+      ]
+    },
     {
       "sourceId": "aba",
       "status": "gap",
@@ -19,6 +29,16 @@
       "errors": [
         {
           "eventId": "pbe:2027",
+          "code": "evidence_changed"
+        }
+      ]
+    },
+    {
+      "sourceId": "toronto",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "tbs:meeting:2026-12-14",
           "code": "evidence_changed"
         }
       ]
@@ -136,9 +156,9 @@
         "bonsai-art",
         "saar-club"
       ],
-      "reachableSources": 2,
-      "functionalImportSources": 2,
-      "confirmedFutureCount": 5,
+      "reachableSources": 1,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 3,
       "firstFutureDate": "2027-03-20",
       "gap": null
     },
@@ -238,9 +258,9 @@
         "toronto"
       ],
       "reachableSources": 1,
-      "functionalImportSources": 1,
-      "confirmedFutureCount": 4,
-      "firstFutureDate": "2026-12-14",
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 3,
+      "firstFutureDate": "2027-01-11",
       "gap": null
     },
     {
