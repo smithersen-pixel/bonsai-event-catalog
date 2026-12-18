@@ -2,12 +2,12 @@
   "kind": "bonsai-event-catalog-manifest",
   "schemaVersion": 1,
   "minimumReaderVersion": 2,
-  "releaseSequence": 1797495689,
-  "catalogVersion": "2026-12-17.1797495689",
-  "publishedAt": "2026-12-17T08:21:29Z",
+  "releaseSequence": 1797582087,
+  "catalogVersion": "2026-12-18.1797582087",
+  "publishedAt": "2026-12-18T08:21:27Z",
   "catalog": {
-    "path": "releases/events-2026-12-17.1797495689.json",
-    "sha256": "cb34e099f678ace01df59485861f5b2889b4b72ce8c88e0aa4ef49fd6a5fbd11",
-    "bytes": 104957
+    "path": "releases/events-2026-12-18.1797582087.json",
+    "sha256": "e9164133a165a9d9a6f4209102c6962cb3432b39441b7ecc7220e077732b93d9",
+    "bytes": 104777
   }
 }
