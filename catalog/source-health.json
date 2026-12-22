@@ -1,8 +1,18 @@
 {
   "sourceRevision": "c2f5079c2ef808fae090de113ff7c8da52486fff",
-  "updatedAt": "2026-12-21T08:20:11Z",
-  "catalogVersion": "2026-12-21.1797841292",
+  "updatedAt": "2026-12-22T08:20:10Z",
+  "catalogVersion": "2026-12-22.1797927685",
   "alerts": [
+    {
+      "sourceId": "bonsai-art",
+      "status": "error",
+      "errors": [
+        {
+          "code": "URLError",
+          "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1010)>"
+        }
+      ]
+    },
     {
       "sourceId": "aba",
       "status": "gap",
@@ -15,11 +25,11 @@
     },
     {
       "sourceId": "pacific-expo",
-      "status": "stale",
+      "status": "error",
       "errors": [
         {
-          "eventId": "pbe:2027",
-          "code": "evidence_changed"
+          "code": "HTTPError",
+          "message": "HTTP Error 404: Not Found"
         }
       ]
     },
@@ -54,7 +64,7 @@
       "errors": [
         {
           "code": "HTTPError",
-          "message": "HTTP Error 404: Not Found"
+          "message": "HTTP Error 500: Internal Server Error"
         }
       ]
     },
@@ -156,9 +166,9 @@
         "bonsai-art",
         "saar-club"
       ],
-      "reachableSources": 2,
-      "functionalImportSources": 2,
-      "confirmedFutureCount": 5,
+      "reachableSources": 1,
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 3,
       "firstFutureDate": "2027-03-20",
       "gap": null
     },
@@ -240,7 +250,7 @@
       "sourceIds": [
         "pacific-expo"
       ],
-      "reachableSources": 1,
+      "reachableSources": 0,
       "functionalImportSources": 0,
       "confirmedFutureCount": 0,
       "firstFutureDate": null,
