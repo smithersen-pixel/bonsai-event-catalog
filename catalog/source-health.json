@@ -1,7 +1,7 @@
 {
   "sourceRevision": "c2f5079c2ef808fae090de113ff7c8da52486fff",
-  "updatedAt": "2026-12-22T08:20:10Z",
-  "catalogVersion": "2026-12-22.1797927685",
+  "updatedAt": "2026-12-23T08:20:11Z",
+  "catalogVersion": "2026-12-23.1798014091",
   "alerts": [
     {
       "sourceId": "bonsai-art",
@@ -25,11 +25,11 @@
     },
     {
       "sourceId": "pacific-expo",
-      "status": "error",
+      "status": "stale",
       "errors": [
         {
-          "code": "HTTPError",
-          "message": "HTTP Error 404: Not Found"
+          "eventId": "pbe:2027",
+          "code": "evidence_changed"
         }
       ]
     },
@@ -64,7 +64,7 @@
       "errors": [
         {
           "code": "HTTPError",
-          "message": "HTTP Error 500: Internal Server Error"
+          "message": "HTTP Error 404: Not Found"
         }
       ]
     },
@@ -250,7 +250,7 @@
       "sourceIds": [
         "pacific-expo"
       ],
-      "reachableSources": 0,
+      "reachableSources": 1,
       "functionalImportSources": 0,
       "confirmedFutureCount": 0,
       "firstFutureDate": null,
