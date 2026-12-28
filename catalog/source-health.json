@@ -1,22 +1,22 @@
 {
   "sourceRevision": "c2f5079c2ef808fae090de113ff7c8da52486fff",
-  "updatedAt": "2026-12-27T08:20:11Z",
-  "catalogVersion": "2026-12-27.1798359685",
+  "updatedAt": "2026-12-28T08:20:13Z",
+  "catalogVersion": "2026-12-28.1798446101",
   "alerts": [
-    {
-      "sourceId": "bonsai-art",
-      "status": "error",
-      "errors": [
-        {
-          "code": "URLError",
-          "message": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get issuer certificate (_ssl.c:1010)>"
-        }
-      ]
-    },
     {
       "sourceId": "aba",
       "status": "gap",
       "errors": []
+    },
+    {
+      "sourceId": "long-valley",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "longvalley:boerse:2027",
+          "code": "evidence_changed"
+        }
+      ]
     },
     {
       "sourceId": "irish-iba",
@@ -39,6 +39,16 @@
       "errors": [
         {
           "eventId": "tbs:meeting:2026-12-14",
+          "code": "evidence_changed"
+        }
+      ]
+    },
+    {
+      "sourceId": "illawarra",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "aabc:39:2027",
           "code": "evidence_changed"
         }
       ]
@@ -166,9 +176,9 @@
         "bonsai-art",
         "saar-club"
       ],
-      "reachableSources": 1,
-      "functionalImportSources": 1,
-      "confirmedFutureCount": 3,
+      "reachableSources": 2,
+      "functionalImportSources": 2,
+      "confirmedFutureCount": 5,
       "firstFutureDate": "2027-03-20",
       "gap": null
     },
@@ -202,10 +212,10 @@
         "long-valley"
       ],
       "reachableSources": 1,
-      "functionalImportSources": 1,
-      "confirmedFutureCount": 1,
-      "firstFutureDate": "2027-04-17",
-      "gap": null
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
     },
     {
       "countryCode": "GB",
@@ -285,10 +295,10 @@
         "nzba"
       ],
       "reachableSources": 2,
-      "functionalImportSources": 1,
-      "confirmedFutureCount": 1,
-      "firstFutureDate": "2027-05-21",
-      "gap": null
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
     },
     {
       "countryCode": "NZ",
@@ -594,10 +604,10 @@
         "singapore"
       ],
       "reachableSources": 1,
-      "functionalImportSources": 1,
-      "confirmedFutureCount": 1,
-      "firstFutureDate": "2026-12-27",
-      "gap": null
+      "functionalImportSources": 0,
+      "confirmedFutureCount": 0,
+      "firstFutureDate": null,
+      "gap": "No confirmed future event in this country in the validated catalog. Official source reachability is not event coverage."
     }
   ]
 }
