@@ -1,7 +1,7 @@
 {
   "sourceRevision": "c2f5079c2ef808fae090de113ff7c8da52486fff",
-  "updatedAt": "2026-12-29T08:20:09Z",
-  "catalogVersion": "2026-12-29.1798532489",
+  "updatedAt": "2026-12-30T08:20:09Z",
+  "catalogVersion": "2026-12-30.1798618889",
   "alerts": [
     {
       "sourceId": "aba",
@@ -147,6 +147,16 @@
       "sourceId": "wbff-global",
       "status": "gap",
       "errors": []
+    },
+    {
+      "sourceId": "biella",
+      "status": "stale",
+      "errors": [
+        {
+          "eventId": "biella:2027-01-23",
+          "code": "evidence_changed"
+        }
+      ]
     },
     {
       "sourceId": "powsin",
@@ -516,9 +526,9 @@
         "biella"
       ],
       "reachableSources": 3,
-      "functionalImportSources": 2,
-      "confirmedFutureCount": 2,
-      "firstFutureDate": "2027-01-23",
+      "functionalImportSources": 1,
+      "confirmedFutureCount": 1,
+      "firstFutureDate": "2027-10-01",
       "gap": null
     },
     {
